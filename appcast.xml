@@ -5,6 +5,23 @@
 <description>Updates für Jarvis (Agentur Akkus)</description>
 <language>de</language>
 <item>
+  <title>Jarvis 1.19 (Testfassung)</title>
+  <pubDate>Mon, 30 Nov 2026 12:03:51 GMT</pubDate>
+  <sparkle:version>1.19.1</sparkle:version>
+  <sparkle:shortVersionString>1.19</sparkle:shortVersionString>
+  <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+  <sparkle:channel>test</sparkle:channel>
+  <description><![CDATA[<h3>Neu</h3><ul><li><b>Chats zwischen Gastfamilie und Au-pair</b> als eigener Menüpunkt, wie im Admin der Website: links „Wartet auf dich“, „Laufend“, „Beendet“ mit Suche, rechts der Chat. Freigeben, ablehnen, pausieren, fortsetzen, beenden, Meldungen erledigen und als Team schreiben. Bilder und PDFs der Familien öffnen sich in Jarvis, ohne gespeichert zu werden. Neue Nachrichten erscheinen von selbst.</li><li><b>Akten mit vier Säulen:</b> Gastfamilien, Au-pairs, Freiwillige und Schaufenster.</li><li><b>Freiwillige (FSJ, FÖJ, BFD):</b> Liste mit Suche und eigene Akte mit Person, Angaben, Unterlagen und Dokumenten. „Geprüft“, Vermittelt, Ablehnen, Wiederaufnehmen und Löschen wie im Admin der Website.</li><li><b>Au-pairs und Freiwillige als neue Liste:</b> oben die Suche (auch nach Land, Deutsch, Start, E-Mail oder Telefon, z. B. „land:Kenia“), darunter „Vollständig“ und eingeklappt „Unvollständig“ nach Grund.</li><li><b>Schaufenster:</b> Kandidaten-Profile für die Arbeitgeber-Seite anlegen, Fotos, Video und Dossier hochladen, Status Frei, Reserviert oder Vermittelt mit „seit … Tagen“, Standort-Hinweis und „Von der Seite nehmen“.</li><li><b>Au-pair-Akte:</b> neuer Reiter „Dokumente“ (was vor der Zusage unterschrieben wird, mit „Neue Fassung anlegen“ und „Auf Papier unterschrieben“), Verweis auf die Freiwilligen-Akte desselben Kontos, „Staatsangehörigkeit“ statt „Herkunftsland“. Kündigungsschreiben und das Video beim Wechsel-Au-pair stehen als freiwillig da.</li><li><b>Menü in drei Gruppen:</b> Dashboard, Jarvis, Aufgaben, Kalender | Chats, Akten, Verträge | Einstellungen.</li></ul><h3>Behoben</h3><ul><li><b>Akten aktualisieren sich wieder von selbst.</b> Die Website meldet Änderungen seit dem 26.11. über einen neuen Kanal; Jarvis hört jetzt dort zu.</li></ul>]]></description>
+  <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.19.1.zip" type="application/octet-stream" sparkle:edSignature="sqW1Ay7WXi7x8RHW/9d3ChSiWE7ZksdA32pjvnAjr4rUTITzAK5Zeokd4ugJeZfDeUlaDdKgFFPzge7/zSi7Dw==" length="10102603"/>
+  <sparkle:deltas>
+    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.19.1-von-1.18.13.delta" sparkle:deltaFrom="1.18.13" type="application/octet-stream" sparkle:edSignature="U9hnS9sRRRfSYRvZosp+z5WYWBx4fSWINBOksFMcfKc0YK8IxZ0dZlWj2RI4BnzT52pNpxYye5hfgdMT+8QwDg==" length="890950"/>
+    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.19.1-von-1.18.12.delta" sparkle:deltaFrom="1.18.12" type="application/octet-stream" sparkle:edSignature="Ko4QKc//F0LgAmwOa9L5OEYKQge9u/gRAW2zZ1p3cHXVBQNs0WtyyixRKs4speTYL58QwCUIS0Voi4QS2ZOLCQ==" length="891142"/>
+    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.19.1-von-1.18.11.delta" sparkle:deltaFrom="1.18.11" type="application/octet-stream" sparkle:edSignature="hGn5SMbV8ChSZmmghXJ8uWpD62a4/mzSNFRrM48jH6lcZNp82AzEYi7b649NrGaER2kzyWz4/8dt61rSEImRDQ==" length="910734"/>
+    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.19.1-von-1.18.10.delta" sparkle:deltaFrom="1.18.10" type="application/octet-stream" sparkle:edSignature="Ee3QAwFI/bPyPOO9aTfcBfMYUpaZC8kwm1YpRbYWEXS47U8uiHediMiaSv6aFuRO9OCZuvGzWF6TL22eu8B9Aw==" length="905158"/>
+    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.19.1-von-1.18.9.delta" sparkle:deltaFrom="1.18.9" type="application/octet-stream" sparkle:edSignature="/8+adTvTCGBry9aHHxjgg/N4iNo5D7fPt/UB1FpqkzOUFzGpiu1ps6crydV23ii8WTIeZE7CQsvVJ3H7nvnGBg==" length="904986"/>
+  </sparkle:deltas>
+</item>
+<item>
   <title>Jarvis 1.18 (Testfassung)</title>
   <pubDate>Wed, 25 Nov 2026 15:57:01 GMT</pubDate>
   <sparkle:version>1.18.13</sparkle:version>
@@ -237,23 +254,6 @@
     <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.17.3-von-1.16.3.delta" sparkle:deltaFrom="1.16.3" type="application/octet-stream" sparkle:edSignature="QmJ5xWtcFLf8g3fUhIfvBbgUKcO0DGl/0ThDRk7HbwwcnpRI6kyQsCi6nJ6mhGAzMRqLPoo14821+nbpbxPBCg==" length="561622"/>
     <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.17.3-von-1.16.2.delta" sparkle:deltaFrom="1.16.2" type="application/octet-stream" sparkle:edSignature="lk9zPUvaaFatNO7ZXT0V8fFNY3vdQR0EBvG0wZjLbUUFa1KXe3ebxPj8UerDGYEQlKVrEgR6pjk2pa5P2WwYAA==" length="600894"/>
     <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.17.3-von-1.16.1.delta" sparkle:deltaFrom="1.16.1" type="application/octet-stream" sparkle:edSignature="HHROLYCUXR0UEuO9NjEMXlCefNKk7cO2Q2H8AqpcI7ra4on5eoY9jsdw2TWtqfmHa3xXE6TIvtLu01W27oI+Bw==" length="640014"/>
-  </sparkle:deltas>
-</item>
-<item>
-  <title>Jarvis 1.17 (Testfassung)</title>
-  <pubDate>Tue, 24 Nov 2026 15:04:51 GMT</pubDate>
-  <sparkle:version>1.17.2</sparkle:version>
-  <sparkle:shortVersionString>1.17</sparkle:shortVersionString>
-  <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-  <sparkle:channel>test</sparkle:channel>
-  <description><![CDATA[<h3>Neu</h3><ul><li><b>Ein Tab „Jarvis“</b> statt „Diktat“ und „Meetings“, direkt unter dem Dashboard. Oben wechselst du zwischen <b>Protokolle</b>, <b>Diktat</b> und <b>Live</b>.</li><li><b>Protokolle als Zeitstrahl.</b> Jedes Meeting mit Tag und Titel an einer gemalten Linie, nach Monaten. Rechts ein Monatskalender: Tage mit Meetings sind als Farbklecks markiert, ein Klick springt hin. Oben eine Suche.</li><li><b>Titel direkt ändern.</b> Doppelklick auf den Titel oder der Stift, Enter speichert (Esc bricht ab). Jede Änderung ist eine Version. Ältere Protokolle bekommen mit Apple Intelligence einmal einen passenden Titel statt „Meeting … am …“.</li><li><b>Reihenfolge im Tab:</b> Live · Diktat · Protokolle. Jarvis öffnet mit „Live“.</li><li><b>Kapitel passen ins Fenster.</b> Jede Folie ist so groß, dass nichts mehr nach unten gescrollt werden muss; geblättert wird seitlich (Pfeiltasten oder ‹ ›).</li><li><b>Dritte Ansicht „Text“</b> neben Bericht und Kapitel: das reine Gespräch zum Lesen, mit Namen und Uhrzeit, Sätze derselben Person zusammengefasst.</li><li><b>„Zahlen aus dem Gespräch“ entfernt</b> (Bericht und Kapitel), weil die Zahlen ohne Zusammenhang nichts sagen.</li><li><b>Bericht im Tab.</b> Ein Klick öffnet die Seite gleich hier, mit Umschalter Bericht/Kapitel, Versionen und Nachbearbeiten. „← Protokolle“ führt zurück. Auch „Öffnen“ nach einem Meeting landet hier.</li></ul><h3>Das müsst ihr tun</h3><ul><li>Nichts.</li></ul><h3>Bleibt erhalten</h3><ul><li>Alles aus 1.16. Protokolle, Berichte und Versionen bleiben, wo sie sind.</li></ul>]]></description>
-  <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.17.2.zip" type="application/octet-stream" sparkle:edSignature="n/zOLl1Hh7INy4v8G6crowh14Zu6nqJslrEpwqvtrEwgq+OKlIi5aodJvuuV09UF4ZZHNqspACXG2cQWSCkWBQ==" length="9794965"/>
-  <sparkle:deltas>
-    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.17.2-von-1.17.1.delta" sparkle:deltaFrom="1.17.1" type="application/octet-stream" sparkle:edSignature="MGJOev1722HAFkOfsrkQO/kNO1Qz8AGHpnivxpad2cLlIioIbp2rrqKlhyrcE8J67qA+0bdTUfoBIw7jEFpSDw==" length="388130"/>
-    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.17.2-von-1.16.3.delta" sparkle:deltaFrom="1.16.3" type="application/octet-stream" sparkle:edSignature="OmZQ/7WJxh85ncyW9cEKyQY64ptGoKOj3b0QKfhEYdpdYKHo/+R7p2tD88vxcOYqLbb2OafEGlEWlEv7Q9BVBw==" length="560414"/>
-    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.17.2-von-1.16.2.delta" sparkle:deltaFrom="1.16.2" type="application/octet-stream" sparkle:edSignature="gqbVjE7JX2gKw22LIoO4nF5kYaeyJXiFDSAt54k1mDxOHNMTidqISHeLk+VnlCkWDp85XVu/x5IiE9XIcksUBA==" length="599774"/>
-    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.17.2-von-1.16.1.delta" sparkle:deltaFrom="1.16.1" type="application/octet-stream" sparkle:edSignature="RW5ErT9EO0GcTdU5Vn/4czaS9AOkt2pB9WwhV9R90ksH6lQKxzxflZd+mjuSwj1+/sbHggQp9WUWGkgqxeqqAw==" length="640962"/>
-    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.17.2-von-1.15.2.delta" sparkle:deltaFrom="1.15.2" type="application/octet-stream" sparkle:edSignature="BlTibrKUIKPbX9MEsA4CUQwedX4KK1WEFqbL927NpRaefickSds2h0pj/j3waxIwi0nc209BbBY5UM8jdYkrCA==" length="755870"/>
   </sparkle:deltas>
 </item>
 </channel>
