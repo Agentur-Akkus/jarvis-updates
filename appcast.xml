@@ -6,6 +6,23 @@
 <language>de</language>
 <item>
   <title>Jarvis 1.19 (Testfassung)</title>
+  <pubDate>Thu, 03 Dec 2026 13:05:02 GMT</pubDate>
+  <sparkle:version>1.19.6</sparkle:version>
+  <sparkle:shortVersionString>1.19</sparkle:shortVersionString>
+  <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+  <sparkle:channel>test</sparkle:channel>
+  <description><![CDATA[<ul><li>Kleine Verbesserungen und Fehlerbehebungen.</li></ul>]]></description>
+  <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.19.6.zip" type="application/octet-stream" sparkle:edSignature="THWCWKa5qxXfwCSv95H8/ULMT2aaBmbA4+RaJYMquCu1NsZ7fyzoHfFOazPo6u+pCkFuGfMJDKeo683ILH+5CA==" length="10416210"/>
+  <sparkle:deltas>
+    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.19.6-von-1.19.5.delta" sparkle:deltaFrom="1.19.5" type="application/octet-stream" sparkle:edSignature="rVl9s0NHKRHnBRAYpjhwUyAmdftDpvyeBsbA7w4n6om3C0TNm+8HTZpuOTqDjx/yFt/1HiUaR2xlq3I/ePfDDA==" length="11378"/>
+    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.19.6-von-1.19.4.delta" sparkle:deltaFrom="1.19.4" type="application/octet-stream" sparkle:edSignature="7MVG4YRzwk4LN0B1LeYegiO/ztWNoD3XluM91N26q5BTaM3ZCpIjfEpUPd8fLgWMXsWoH0RV0UVVFBkMnTOtAw==" length="357738"/>
+    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.19.6-von-1.19.3.delta" sparkle:deltaFrom="1.19.3" type="application/octet-stream" sparkle:edSignature="nZiCcv749A3r4l+/QUKhNvNj8RFJJRYqypqKpYjWnvF0TrYiKZJAB455mOxDfo7XmpvRQ1kCqZxSMXVwbc3sAw==" length="772810"/>
+    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.19.6-von-1.19.2.delta" sparkle:deltaFrom="1.19.2" type="application/octet-stream" sparkle:edSignature="R4FaQzeSMXlJ+56XRacim/VQSJUkES81mtbYl2ZXSIS/Gb+kFHGc8XqnZwIwG9NOhgp8mSUsisS1e/ck1H6+CQ==" length="1030966"/>
+    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.19.6-von-1.19.1.delta" sparkle:deltaFrom="1.19.1" type="application/octet-stream" sparkle:edSignature="M9zSDSLxJZVhkvLedp4wFyUzfW33ts9194+2OY6IkGckZbuzcbWVWScj22m5foXb3CL+0qwaaPnnLVvKig+yBg==" length="1041706"/>
+  </sparkle:deltas>
+</item>
+<item>
+  <title>Jarvis 1.19 (Testfassung)</title>
   <pubDate>Thu, 03 Dec 2026 13:03:17 GMT</pubDate>
   <sparkle:version>1.19.5</sparkle:version>
   <sparkle:shortVersionString>1.19</sparkle:shortVersionString>
@@ -238,23 +255,6 @@
     <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.18.5-von-1.18.2.delta" sparkle:deltaFrom="1.18.2" type="application/octet-stream" sparkle:edSignature="Xxf2kk967JaofFVbroXq3Yp3dmR55bhUh2tG5HVktqh86RgK11oYy/m2dWKBMEKa+9Ukno42bWqFTVYSLnq8BA==" length="609934"/>
     <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.18.5-von-1.18.1.delta" sparkle:deltaFrom="1.18.1" type="application/octet-stream" sparkle:edSignature="6/cdZgMvQmUdlqLennvwrpOP4Ea45Ey8yk1KEyV66CBgEBKWGzJFF/ezPqPa2Iq98KcbmpXARLz9xmr0CyFPBQ==" length="609810"/>
     <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.18.5-von-1.17.3.delta" sparkle:deltaFrom="1.17.3" type="application/octet-stream" sparkle:edSignature="J8kAWeQ4REMTkZ4pgZN3pNQHq3MAildr41fQrFMSku1yLaxQLxU98i2+uRmTv5bctidGu1eAh7pb3EqfF1jpCg==" length="576018"/>
-  </sparkle:deltas>
-</item>
-<item>
-  <title>Jarvis 1.18 (Testfassung)</title>
-  <pubDate>Tue, 24 Nov 2026 16:31:01 GMT</pubDate>
-  <sparkle:version>1.18.4</sparkle:version>
-  <sparkle:shortVersionString>1.18</sparkle:shortVersionString>
-  <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-  <sparkle:channel>test</sparkle:channel>
-  <description><![CDATA[<h3>Neu</h3><ul><li><b>Oben links: Logo und „Agentur Akkus“.</b> Das Logo-Zeichen steht still, über den Schriftzug läuft beim Öffnen einmal ein sanfter Lichtstreifen, bei Maus darüber noch einmal. Die Glocke sitzt rechts auf derselben Höhe.</li><li><b>Gewählter Bereich als Milchglas</b> statt dunkelgrün. Die Markierung gleitet mit einer kleinen Feder zum neuen Bereich.</li><li><b>Weiche Farben in der Seitenleiste</b> (Salbei und Sand), damit das Glas wirkt.</li><li><b>Dashboard: „Heute im Kalender“.</b> Statt Wochen-Ring und „Zuletzt erledigt“ steht oben eine grüne Karte mit dem Termin, der gerade läuft oder als Nächstes kommt, und ein Ring zählt bis zum Beginn herunter. Darunter dein Tag als Liste mit Uhrzeit und Teilnehmern, eine rote Linie zeigt, wo du gerade bist. Ein Klick öffnet den Kalender. Deine Aufgaben bleiben links. Gleich wie im Admin der Website.</li><li>Mit „Bewegung reduzieren“ in macOS steht alles still. Die Bewegungen laufen auf der Grafikkarte und kosten danach keine Rechenzeit.</li></ul>]]></description>
-  <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.18.4.zip" type="application/octet-stream" sparkle:edSignature="EDAmBWyrqkFI/1LJqfI83iZoctepmpgQfbpTXw3PHH4h0fJ3WHaynCssJxF8npjEt7oCI5lOGPgaqgqxe7TQCQ==" length="9819833"/>
-  <sparkle:deltas>
-    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.18.4-von-1.18.3.delta" sparkle:deltaFrom="1.18.3" type="application/octet-stream" sparkle:edSignature="QxUwuFC1dHBUdYcF9gFmnKIIpjiQhKKeiy6F61PtefrT6R8fHxZdUtWJFKM/q9g11jxOhK+GXXVkoFwyZpYnCw==" length="250274"/>
-    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.18.4-von-1.18.2.delta" sparkle:deltaFrom="1.18.2" type="application/octet-stream" sparkle:edSignature="DMHwMLG1JQEff7aHvdMrYVEO+9xx6GRtjm7pYtJIA6xfEKkA+PMcQeGL/V8X+hOL8rccMbVXal9yevVRJO09Aw==" length="607166"/>
-    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.18.4-von-1.18.1.delta" sparkle:deltaFrom="1.18.1" type="application/octet-stream" sparkle:edSignature="67RcvZ06RnC18coiUn0CXP26ToblCPFzcAmnb34M3TvP2W69MC5hdOPp0uVGL9XgWNGO7txwypoyWY+C5v2tCA==" length="606646"/>
-    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.18.4-von-1.17.3.delta" sparkle:deltaFrom="1.17.3" type="application/octet-stream" sparkle:edSignature="t02EAcQa86kxex9ObNJvzwBUc7xgjMO96pgaMewdA81jmIt4Y8TYCmV/zcwZhUUMLwNhOcSDQhKGZHoOtifzDw==" length="579110"/>
-    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.18.4-von-1.17.2.delta" sparkle:deltaFrom="1.17.2" type="application/octet-stream" sparkle:edSignature="fSHW5qr4boRfa+bzHIRPn1VNX2RIFpPxdDag7l50UfBDXVCkgdKYNcwqOkIJ84iIxxfgxCG2qXcKMYQhlzh1Cw==" length="578798"/>
   </sparkle:deltas>
 </item>
 </channel>
