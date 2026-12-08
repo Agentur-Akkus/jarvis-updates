@@ -5,6 +5,23 @@
 <description>Updates für Jarvis (Agentur Akkus)</description>
 <language>de</language>
 <item>
+  <title>Jarvis 1.19.10 (Testfassung)</title>
+  <pubDate>Tue, 08 Dec 2026 18:13:25 GMT</pubDate>
+  <sparkle:version>1.19.10.1</sparkle:version>
+  <sparkle:shortVersionString>1.19.10</sparkle:shortVersionString>
+  <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+  <sparkle:channel>test</sparkle:channel>
+  <description><![CDATA[<h3>Neu</h3><ul><li><b>Die Anmelde-Animation läuft wieder bei jedem Öffnen:</b> Zwei Farbtropfen fallen aufs Papier und malen das Logo, ein Pinsel zieht den Schriftzug, danach gleitet die Anmeldung herein. Bisher lief sie nur beim allerersten Öffnen auf einem Mac, danach blendete das Bild nur kurz ein. Die Farbspur der Maus über dem Bild bleibt wie sie ist.</li><li>Das Anmeldefenster ist jetzt geschützt: Ändert sich daran etwas ohne Fabios Freigabe, lässt sich Jarvis nicht mehr bauen.</li></ul><h3>Das müsst ihr tun</h3><ul><li>Nichts. Zu sehen beim nächsten Abmelden und Anmelden.</li></ul><h3>Bleibt erhalten</h3><ul><li>Alles aus 1.19.9, alle Einstellungen, Freigaben, Protokolle und die Anmeldung.</li></ul><h3>Nicht getestet</h3><ul><li>Mit „Bewegung reduzieren“ in macOS blendet das Bild weiterhin nur sanft ein (gewollt).</li></ul>]]></description>
+  <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.19.10.1.zip" type="application/octet-stream" sparkle:edSignature="6hgyJJYGpITwVzt9KmSfhl8gpqWLyrYAYHz8ALKVkXbGzMg/QKG/pKny9l67FK8urUsFeUBvODXUC18BIz3sDw==" length="10506205"/>
+  <sparkle:deltas>
+    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.19.10.1-von-1.19.9.1.delta" sparkle:deltaFrom="1.19.9.1" type="application/octet-stream" sparkle:edSignature="vceZ44sIdSLV+wI+GaPugmHU/UBtnKlmrFVw284djGP4WK7NCItoAXiRST46CaesdMN6wJY4D+JDr/8EaKFvDA==" length="281282"/>
+    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.19.10.1-von-1.19.8.delta" sparkle:deltaFrom="1.19.8" type="application/octet-stream" sparkle:edSignature="jdIwNnjvgWC7dp/arQpmktpwgl07CjLckg9nxIpRDcj0p+qqpjm3QV3zBUbKmB18G94yGgi/qXUQrYP1sB0sCQ==" length="749918"/>
+    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.19.10.1-von-1.19.7.delta" sparkle:deltaFrom="1.19.7" type="application/octet-stream" sparkle:edSignature="d+Uuou95jXRmxniZzUvwH/kqlKWgRp6h2IRmNUxUYPl6PFizFatQ+9tSmz7T1py5zTzHMXKeYIHSioY3TEL7AA==" length="822618"/>
+    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.19.10.1-von-1.19.6.delta" sparkle:deltaFrom="1.19.6" type="application/octet-stream" sparkle:edSignature="+J9Yqy+VypycGqac2+rc8FckDBWCkdRsorlpkDVd3YrXSL/SPpzdA3qZZHsRTK1hufiV/UZxIBEhwu24Al/GCQ==" length="818218"/>
+    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.19.10.1-von-1.19.5.delta" sparkle:deltaFrom="1.19.5" type="application/octet-stream" sparkle:edSignature="677z1otGYXLXECZ1AnTmoyS2QnmGterLgPNmL5Y7N+GDxl8A+AKCMRfLaakXGcK2Rl4CTYFL7RU9591a4sfnDQ==" length="817914"/>
+  </sparkle:deltas>
+</item>
+<item>
   <title>Jarvis 1.19.9 (Testfassung)</title>
   <pubDate>Tue, 08 Dec 2026 18:01:24 GMT</pubDate>
   <sparkle:version>1.19.9.1</sparkle:version>
@@ -238,23 +255,6 @@
     <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.18.9-von-1.18.6.delta" sparkle:deltaFrom="1.18.6" type="application/octet-stream" sparkle:edSignature="4RzJj0bi2YAVO7Zqw0nhBWYa0tcZWCq7EDglOHvwyGE4IpWL1F8KknrRSInzubQkAXvEYgmImAqdWiddrRb1Cw==" length="401826"/>
     <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.18.9-von-1.18.5.delta" sparkle:deltaFrom="1.18.5" type="application/octet-stream" sparkle:edSignature="BvQzM2v6Oo1QhN2OVCZf3DuezaymJa8geNHb5L/GkUyWydkoX/gNXkYBN2blSRnF0YgnTWIvGUlYEjpYnh8jAg==" length="452978"/>
     <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.18.9-von-1.18.4.delta" sparkle:deltaFrom="1.18.4" type="application/octet-stream" sparkle:edSignature="ofVfJY+2D21OC+5qmJuNSx31Ks8bvC4GhwsUPWX74IWA4K9cNYy2eerJGH+r7ibE1t1ncZeMVEnLLoVovzpUAw==" length="453178"/>
-  </sparkle:deltas>
-</item>
-<item>
-  <title>Jarvis 1.18 (Testfassung)</title>
-  <pubDate>Tue, 24 Nov 2026 19:06:27 GMT</pubDate>
-  <sparkle:version>1.18.8</sparkle:version>
-  <sparkle:shortVersionString>1.18</sparkle:shortVersionString>
-  <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-  <sparkle:channel>test</sparkle:channel>
-  <description><![CDATA[<h3>Neu</h3><ul><li><b>Oben links: Logo und „Agentur Akkus“.</b> Das Logo-Zeichen steht still, über den Schriftzug läuft beim Öffnen einmal ein sanfter Lichtstreifen, bei Maus darüber noch einmal. Die Glocke sitzt rechts auf derselben Höhe.</li><li><b>Gewählter Bereich als Milchglas</b> statt dunkelgrün. Die Markierung gleitet mit einer kleinen Feder zum neuen Bereich.</li><li><b>Weiche Farben in der Seitenleiste</b> (Salbei und Sand), damit das Glas wirkt.</li><li><b>Dashboard: „Heute im Kalender“.</b> Statt Wochen-Ring und „Zuletzt erledigt“ steht oben eine grüne Karte mit dem Termin, der gerade läuft oder als Nächstes kommt, und ein Ring zählt bis zum Beginn herunter. Darunter dein Tag als Liste mit Uhrzeit und Teilnehmern, eine rote Linie zeigt, wo du gerade bist (nur zwischen deinem ersten und letzten Termin). Ein Klick auf einen Termin öffnet den Kalender. Deine Aufgaben bleiben links. Gleich wie im Admin der Website.</li><li><b>Dashboard in Milchglas.</b> Weiche Farbflecken in Salbei, Sand, Pfirsich und Himmelblau liegen hinter dem ganzen Dashboard. Deine Aufgaben und „Heute im Kalender“ stehen auf hellen Glas-Karten, oben fasst eine Glas-Leiste den Tag zusammen: überfällig, heute fällig, Termine und der nächste Termin.</li><li><b>„Nach Updates suchen“ zeigt die richtigen Versionen.</b> Gibt es kein Update, nennt Jarvis jetzt deine installierte Fassung (mit Build) und die neueste verfügbare. Hast du eine Testfassung, die neuer ist als die Fassung für alle, steht das dabei, statt „1.17 ist die neueste Version“.</li><li><b>„Installieren und neu starten“ sagt Bescheid.</b> Läuft gerade ein Meeting, ein Protokoll oder ein Diktat, wartet das Update absichtlich. Jarvis zeigt das jetzt an und startet von selbst neu, sobald es fertig ist. Vorher passierte nach dem Klick scheinbar nichts.</li><li>Mit „Bewegung reduzieren“ in macOS steht alles still. Die Bewegungen laufen auf der Grafikkarte und kosten danach keine Rechenzeit.</li></ul>]]></description>
-  <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.18.8.zip" type="application/octet-stream" sparkle:edSignature="Z4nqgdCySyT8Zu8KT5dMFg5AiDWH6f0Ty/CF7RZG3NF1vWf8Kp5ujfG8F+mOpvGfTv00f9iqBsWyDXrhI3HiBg==" length="9834596"/>
-  <sparkle:deltas>
-    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.18.8-von-1.18.7.delta" sparkle:deltaFrom="1.18.7" type="application/octet-stream" sparkle:edSignature="XQg4Shg55KKkItenEkaBdbOlxy7jD7ASIC5khZTMPi5P8il4JYVJSSPiHBcIzmK5pj90VnHKlXuqoYQzBXWpAw==" length="367546"/>
-    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.18.8-von-1.18.6.delta" sparkle:deltaFrom="1.18.6" type="application/octet-stream" sparkle:edSignature="941jCEWo7XDevNSUgXLkWKWEdSqTzs4RRc42paE3BRan+ZEhgfbrPyoNe/AccGxOcXf7snyOCSIcuacI3D4/CA==" length="401538"/>
-    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.18.8-von-1.18.5.delta" sparkle:deltaFrom="1.18.5" type="application/octet-stream" sparkle:edSignature="jAAKDfuQKDBtUtOS0+d771Fh//lphpTfu4naIR5iMa9PtJCuOvNoUtSIdPm7QrZ9cW5ALyKgU863eoVA7qbGBQ==" length="446206"/>
-    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.18.8-von-1.18.4.delta" sparkle:deltaFrom="1.18.4" type="application/octet-stream" sparkle:edSignature="67wdDGz9zuYnapxNB3R5Wb84io0MLMl+dgVPxcseut3l0HbIX1P6hElQVNSHV8DnxomVJUZg3Kq8nwe/uz0oDw==" length="443750"/>
-    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.18.8-von-1.18.3.delta" sparkle:deltaFrom="1.18.3" type="application/octet-stream" sparkle:edSignature="w6iMckz5MDNpIr520X5W7nfl4Kdc4QYtoMx54OPi2QdYhKDnauw8E1obHIXKjeOSN5vG8ZiiH39Pw3U8B2oxAA==" length="448134"/>
   </sparkle:deltas>
 </item>
 </channel>
