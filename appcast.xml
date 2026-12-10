@@ -5,6 +5,23 @@
 <description>Updates für Jarvis (Agentur Akkus)</description>
 <language>de</language>
 <item>
+  <title>Jarvis 1.22.0 (Testfassung)</title>
+  <pubDate>Thu, 10 Dec 2026 15:52:28 GMT</pubDate>
+  <sparkle:version>1.22.0.1</sparkle:version>
+  <sparkle:shortVersionString>1.22.0</sparkle:shortVersionString>
+  <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+  <sparkle:channel>test</sparkle:channel>
+  <description><![CDATA[<h3>Neu (wie Release 7 des Admins der Website)</h3><ul><li><b>Menü mit fünf Räumen:</b> oben die Suche, darunter Heute, Nachrichten, Personen, Kalender und Geld. Unterseiten stehen als Reiter oben im Raum. Neue Sachen zeigt ein roter Punkt statt einer Zahl. Einstellungen, Wissen, Technik und Abmelden liegen hinter dem Profilbild unten links.</li><li><b>Suche:</b> findet Bewerber, Familien, Arbeitgeber und Rechnungen, ohne dass man wissen muss, wo sie liegen.</li><li><b>Heute:</b> eine Liste mit Balken für Jetzt, Woche und Automatisch. Wartende Chats und Mails stehen als Aufgaben darin, Fragen der Automatik mit Ja oder Nein ganz oben, „Lief automatisch“ zum Aufklappen. Nach dem Abhaken 3 Sekunden „Rückgängig“.</li><li><b>Automatik:</b> In den Einstellungen unter Firma drei feste Regeln mit Schalter. Was nach außen geht, fragt vorher in „Heute“. „Interessiert“ bei einem Au-pair schickt deshalb keine Mail mehr sofort.</li><li><b>Einstellungen:</b> Reiter Ich, Team, Firma und Technik, oben „Willkommen“. Team zeigt, wer Admin ist, Technik den KI-Zugang und die Infrastruktur.</li><li><b>Personen:</b> Familien und Arbeitgeber als eigene Reiter, Fortschritts-Ring ums Foto. Beim Arbeitgeber zeigt die Kundenakte Zugänge und Unterlagen fürs Schaufenster.</li><li><b>Akte als eine Seite:</b> Teile untereinander zum Aufklappen statt Reiter, großes Foto mittig, Unterlagen mit Haken oder leerem Kreis. Freiwillige und Berufe haben den Teil „Schaufenster“ mit dem Weg dorthin, „Geprüft“ gibt das Profil frei.</li><li><b>Geld:</b> Monatsbalken auf „Offen“ mit Offen, Überfällig und diesem Monat. Ein Klick auf einen Monat zeigt Ring, Aufschlüsselung und die offenen Rechnungen.</li><li><b>Kalender:</b> „Beitreten“ ab 10 Minuten vor dem Meeting, belegte Zeiten anderer grau schraffiert.</li></ul><h3>Bleibt erhalten</h3><ul><li>Alles aus 1.21.3, alle Einstellungen, Freigaben, Protokolle und die Anmeldung. Das Anmeldefenster ist unverändert.</li></ul>]]></description>
+  <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.22.0.1.zip" type="application/octet-stream" sparkle:edSignature="o8X9T93yL53SlCRt7QIeugWSYHGmbdMvsIbD0njlKk8yPKS33j1cETgX3j6z011qTjuMG+pTeYU3PYBiodfoBQ==" length="11696859"/>
+  <sparkle:deltas>
+    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.22.0.1-von-1.21.3.1.delta" sparkle:deltaFrom="1.21.3.1" type="application/octet-stream" sparkle:edSignature="nOkLvSyMxwlxIIvYoXuUNAYaBVHuH1FhXODMYJ1GLgHgwhLeIU5+eVpX4oX4bsMMxe5fSoNMD7MqLBmsqLH9Ag==" length="1059722"/>
+    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.22.0.1-von-1.21.2.1.delta" sparkle:deltaFrom="1.21.2.1" type="application/octet-stream" sparkle:edSignature="hobdDoi8lMIXCDZTnXqDPX+9bhA2tZAn5b44ep2FPMUISK+eAXmF1O6wpDkiVmwbontLxzsXteSl/TGLXkPrDA==" length="1067342"/>
+    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.22.0.1-von-1.21.1.3.delta" sparkle:deltaFrom="1.21.1.3" type="application/octet-stream" sparkle:edSignature="N8eRHNYo7Y1LWi2pNm2JQ0J4MnM15+4K11skkMmp/MtQwMdofC35O80u0vWocqjXMoJCeIvjKEoTWp6vj3hxDg==" length="1094802"/>
+    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.22.0.1-von-1.21.1.2.delta" sparkle:deltaFrom="1.21.1.2" type="application/octet-stream" sparkle:edSignature="RwM4lkzy3ZKOjRijyMgWBC0AHO7Kmt6sYmo+eKARwqt30wAg+MlDEExs6pV4fgaMTBBjWB1ChsVr/5+6FfjjDw==" length="1101082"/>
+    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.22.0.1-von-1.21.1.1.delta" sparkle:deltaFrom="1.21.1.1" type="application/octet-stream" sparkle:edSignature="DpdYXAxVY5VyPBykxo1PGT7OmlFMo7JwN0GkshJnktsKvXcDOXLM/lrS5S+8qS1dB2Ppq/JC4NxH8YlZaIaADQ==" length="1101782"/>
+  </sparkle:deltas>
+</item>
+<item>
   <title>Jarvis 1.21.3 (Testfassung)</title>
   <pubDate>Wed, 09 Dec 2026 19:52:16 GMT</pubDate>
   <sparkle:version>1.21.3.1</sparkle:version>
@@ -240,23 +257,6 @@
     <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.19.9.1-von-1.19.6.delta" sparkle:deltaFrom="1.19.6" type="application/octet-stream" sparkle:edSignature="DLz0l2PEdKe92pLXOVkbNnoJ+SLbf2ebnvYOyyKKO2/keVU1cEligJaU/fxVHKhm2HvFk3/H8MHg9arojQ/7BA==" length="821374"/>
     <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.19.9.1-von-1.19.5.delta" sparkle:deltaFrom="1.19.5" type="application/octet-stream" sparkle:edSignature="h91bm+pts/f87d4rpLENcbHuV6Bk3VbqQALjBHutgurJRkGua6nzreazP+/14tI7JqWhifJUv/UUn6YDoo5ADw==" length="817310"/>
     <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.19.9.1-von-1.19.4.delta" sparkle:deltaFrom="1.19.4" type="application/octet-stream" sparkle:edSignature="xwa/FxsR8ynp6yysvWpQodk75YRtTvdaLcOZCh1p13UDAjOpbAu37x915C0HI3jza3ixE1bsvzqJDFr1IMCwAA==" length="822666"/>
-  </sparkle:deltas>
-</item>
-<item>
-  <title>Jarvis 1.19 (Testfassung)</title>
-  <pubDate>Thu, 03 Dec 2026 13:48:05 GMT</pubDate>
-  <sparkle:version>1.19.8</sparkle:version>
-  <sparkle:shortVersionString>1.19</sparkle:shortVersionString>
-  <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-  <sparkle:channel>test</sparkle:channel>
-  <description><![CDATA[<h3>Neu</h3><ul><li><b>„Akten“ heißt jetzt „Bewerber“</b> mit den Säulen Au-pairs, Freiwillige und Beruf &amp; Ausbildung, wie im Admin der Website. Die Gastfamilien stehen als vierte Säule dabei, „Neuer Erstkontakt“ heißt „Neue Gastfamilie“.</li><li><b>Schaufenster als eigener Menüpunkt</b> direkt unter „Bewerber“: links Kandidaten oder Zugänge, rechts das Profil bzw. der Zugang.</li><li><b>Beruf &amp; Ausbildung (Pflegehelfer, Fachkraft, Ausbildung):</b> Liste mit Suche (auch nach Beruf, Land, E-Mail) und eigene Akte mit Person, Angaben, Unterlagen und Dokumenten, wie im Admin der Website. Zeugnisse mit beglaubigter Übersetzung, Ausweise mit Vorder- und Rückseite. Ablehnen, Wiederaufnehmen, Vermittelt und Löschen. Aktualisiert sich von selbst.</li><li><b>Menü in drei Gruppen:</b> Dashboard, Jarvis, Postfach, Aufgaben, Kalender | Chats, Bewerber, Schaufenster, Verträge | Einstellungen.</li></ul>]]></description>
-  <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.19.8.zip" type="application/octet-stream" sparkle:edSignature="pX8qnfOGZ32+A7bWwGzRmcJskIZg1LdyDkHxC4KHM3UiI43n8/ilGRLSopZjr0CtUpFDIzzep90/BUmedcXmAg==" length="10422290"/>
-  <sparkle:deltas>
-    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.19.8-von-1.19.7.delta" sparkle:deltaFrom="1.19.7" type="application/octet-stream" sparkle:edSignature="yI+Ua2zwwBD7Er/UaGTMHmk/txepwNtuvdbg+8nSaEt1BrYqXk0Of37lItxIspAMrYTB2MzocpQG7f3aHoi7CQ==" length="584098"/>
-    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.19.8-von-1.19.6.delta" sparkle:deltaFrom="1.19.6" type="application/octet-stream" sparkle:edSignature="r1VS/d0UFhc0sFlMYhqqYZqTC3glifidOuasv9uE9oEfnHqmTFGcxQArhFqIITC5vmxaGIrmS8vHldv3bpk7BA==" length="594474"/>
-    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.19.8-von-1.19.5.delta" sparkle:deltaFrom="1.19.5" type="application/octet-stream" sparkle:edSignature="HbcF1eLlZhuwXpFE0I0qKPyKMuSWozaVXG1wxCVYfowsiCnQuCfXOFrpkWWrVonf/YyaTRkyMJf3gZGcY4G/AQ==" length="586914"/>
-    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.19.8-von-1.19.4.delta" sparkle:deltaFrom="1.19.4" type="application/octet-stream" sparkle:edSignature="F5tr3zpN2bBHTcmMo9z/Zxkhi3tV6OMxEDY4IZ2vWbZhAKzYaN6n2U9HGe0/rtTroUtho1Z8NeXMoHlidVGYDQ==" length="584718"/>
-    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.19.8-von-1.19.3.delta" sparkle:deltaFrom="1.19.3" type="application/octet-stream" sparkle:edSignature="zA4ygK6YI29K9b0XhbauzCB5s28sgHDco14tm562J3Yq73oiXs+YDhDS78LT+b0FgJKiL/gHpPcXKf5FaJ4DDw==" length="830118"/>
   </sparkle:deltas>
 </item>
 </channel>
