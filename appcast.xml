@@ -5,6 +5,23 @@
 <description>Updates für Jarvis (Agentur Akkus)</description>
 <language>de</language>
 <item>
+  <title>Jarvis 1.24.0 (Testfassung)</title>
+  <pubDate>Sun, 13 Dec 2026 07:56:13 GMT</pubDate>
+  <sparkle:version>1.24.0.1</sparkle:version>
+  <sparkle:shortVersionString>1.24.0</sparkle:shortVersionString>
+  <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+  <sparkle:channel>test</sparkle:channel>
+  <description><![CDATA[<h3>Neu</h3><ul><li><b>Diktieren während einer Meeting-Aufnahme:</b> fn halten oder zweimal tippen funktioniert jetzt auch, während Jarvis ein Meeting aufnimmt, zum Beispiel für eine kurze WhatsApp. Das Diktat nutzt dasselbe Mikrofon wie das Meeting und hat beim Sprachmodell Vorfahrt, das Live-Gespräch holt danach auf.</li><li><b>Dein Diktat bleibt privat:</b> Was du während des Meetings diktierst, erscheint nicht im Live-Gespräch und nicht im Protokoll. Ausnahme: Meetings nur mit Mikrofon (ohne Systemton), dort könnten sonst Kollegen im Raum fehlen.</li><li><b>fn-Taste zuverlässiger:</b> Jarvis liest die Taste jetzt unabhängig davon, wie beschäftigt die App gerade ist. Hat macOS die Taste kurz nicht weitergegeben, gleicht Jarvis den Stand selbst ab, statt danach „versetzt“ zu reagieren. Halten klappt auch, wenn gerade ein Hinweisfenster offen ist.</li><li><b>Mikrofon-Wechsel im Meeting:</b> Wechselt das Mikrofon mitten im Meeting (z. B. AirPods), nimmt Jarvis weiter auf, statt die Spur still abbrechen zu lassen.</li><li><b>Fehler sichtbar:</b> Kann ein Diktat nicht starten, zeigt Jarvis „Mikrofon nicht verfügbar“ statt nur eine Zeile im Menü.</li></ul><h3>Das müsst ihr tun</h3><ul><li>Nichts. Tipp: Wer im Meeting diktiert, schaltet sich im Meeting-Programm (Teams, Zoom) kurz stumm, sonst hören die anderen mit.</li></ul><h3>Bleibt erhalten</h3><ul><li>Alles aus 1.23.0, alle Einstellungen, Freigaben, Protokolle und die Anmeldung. Das Anmeldefenster ist unverändert.</li></ul><h3>Nicht getestet</h3><ul><li>Diktat während eines echten Meetings mit Teams oder Zoom (Klicktest folgt mit der Testfassung).</li></ul>]]></description>
+  <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.24.0.1.zip" type="application/octet-stream" sparkle:edSignature="5HLp8Nyloi+Yuw4PJBlX0W/QODsFJLNyHVWLbcgiVZAEIw64dcHA+AF2lVMOiAQ/E+pDTiB+Z3pg9xDnWe3wBg==" length="11897351"/>
+  <sparkle:deltas>
+    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.24.0.1-von-1.23.0.1.delta" sparkle:deltaFrom="1.23.0.1" type="application/octet-stream" sparkle:edSignature="5dQLPh9bisBrPCgIZ7CaaN19dTuES7RJfiR7o2cdu0PNHNHF3NvwO/YrhOSk7FNKwmbgCgJ/gdZt2J5/UtJZAA==" length="1319266"/>
+    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.24.0.1-von-1.22.0.1.delta" sparkle:deltaFrom="1.22.0.1" type="application/octet-stream" sparkle:edSignature="oltOhguWQjxM57U/ZFRJTdU+QMMEj4NzQFtMu4wimCvXYqcBd/sneT3gLe+JNoS3orVHQan+LJx9IF//CkMVAQ==" length="1481222"/>
+    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.24.0.1-von-1.21.3.1.delta" sparkle:deltaFrom="1.21.3.1" type="application/octet-stream" sparkle:edSignature="uIL+AKiEhhURpr3IJPtXUVzP3HgFoWRIu3Jbun+thTwxDzcjL0C7iEOR0U7CU+t/uaDWYmbC5NyDmziaFflAAw==" length="1682618"/>
+    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.24.0.1-von-1.21.2.1.delta" sparkle:deltaFrom="1.21.2.1" type="application/octet-stream" sparkle:edSignature="Rd0xTxMC9IfiquEGPGt1o4iXeg1MZ1wHupzMiSlLX50X02v3KHlN0cpw1CKaQuuWCmTvYPquZeKWm7x+dlHtBA==" length="1694698"/>
+    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.24.0.1-von-1.21.1.3.delta" sparkle:deltaFrom="1.21.1.3" type="application/octet-stream" sparkle:edSignature="3uKnDEXAnDsDs6m0IZHCdPWTQetmg0RwkwuzOc78lUqUMNniVJJV9ufj6BrrpMe81udl4k+EiC8+vCrSbRs9DA==" length="1721594"/>
+  </sparkle:deltas>
+</item>
+<item>
   <title>Jarvis 1.23.0 (Testfassung)</title>
   <pubDate>Sun, 13 Dec 2026 05:49:31 GMT</pubDate>
   <sparkle:version>1.23.0.1</sparkle:version>
@@ -240,23 +257,6 @@
     <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.19.11.1-von-1.19.8.delta" sparkle:deltaFrom="1.19.8" type="application/octet-stream" sparkle:edSignature="kkUDkxReqt8YQk+h/88l+orfe9DQAVI8FP103q/Dfo1sg6QOu4w1/HDmS3WGZ5l9QofCimEouVomXlbzcTAGDw==" length="768142"/>
     <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.19.11.1-von-1.19.7.delta" sparkle:deltaFrom="1.19.7" type="application/octet-stream" sparkle:edSignature="hY/4E5c8u1pAGR+SeDmPfFzJYgDgU72v+1xQCEqtpCqA0hsSJ6GfPWjCfNeeCKi8e4rPJR7iaQK9jvwD4YQTAQ==" length="810026"/>
     <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.19.11.1-von-1.19.6.delta" sparkle:deltaFrom="1.19.6" type="application/octet-stream" sparkle:edSignature="QK6LlNijqFuay1dlGH9Hc4YGDh9yr6yhdcSUMjUOd86mfJZ20egVvml0xFPUe7/WV8qev/ssOGMnpVJ/v0QaAw==" length="816918"/>
-  </sparkle:deltas>
-</item>
-<item>
-  <title>Jarvis 1.19.10 (Testfassung)</title>
-  <pubDate>Tue, 08 Dec 2026 18:13:25 GMT</pubDate>
-  <sparkle:version>1.19.10.1</sparkle:version>
-  <sparkle:shortVersionString>1.19.10</sparkle:shortVersionString>
-  <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-  <sparkle:channel>test</sparkle:channel>
-  <description><![CDATA[<h3>Neu</h3><ul><li><b>Die Anmelde-Animation läuft wieder bei jedem Öffnen:</b> Zwei Farbtropfen fallen aufs Papier und malen das Logo, ein Pinsel zieht den Schriftzug, danach gleitet die Anmeldung herein. Bisher lief sie nur beim allerersten Öffnen auf einem Mac, danach blendete das Bild nur kurz ein. Die Farbspur der Maus über dem Bild bleibt wie sie ist.</li><li>Das Anmeldefenster ist jetzt geschützt: Ändert sich daran etwas ohne Fabios Freigabe, lässt sich Jarvis nicht mehr bauen.</li></ul><h3>Das müsst ihr tun</h3><ul><li>Nichts. Zu sehen beim nächsten Abmelden und Anmelden.</li></ul><h3>Bleibt erhalten</h3><ul><li>Alles aus 1.19.9, alle Einstellungen, Freigaben, Protokolle und die Anmeldung.</li></ul><h3>Nicht getestet</h3><ul><li>Mit „Bewegung reduzieren“ in macOS blendet das Bild weiterhin nur sanft ein (gewollt).</li></ul>]]></description>
-  <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.19.10.1.zip" type="application/octet-stream" sparkle:edSignature="6hgyJJYGpITwVzt9KmSfhl8gpqWLyrYAYHz8ALKVkXbGzMg/QKG/pKny9l67FK8urUsFeUBvODXUC18BIz3sDw==" length="10506205"/>
-  <sparkle:deltas>
-    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.19.10.1-von-1.19.9.1.delta" sparkle:deltaFrom="1.19.9.1" type="application/octet-stream" sparkle:edSignature="vceZ44sIdSLV+wI+GaPugmHU/UBtnKlmrFVw284djGP4WK7NCItoAXiRST46CaesdMN6wJY4D+JDr/8EaKFvDA==" length="281282"/>
-    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.19.10.1-von-1.19.8.delta" sparkle:deltaFrom="1.19.8" type="application/octet-stream" sparkle:edSignature="jdIwNnjvgWC7dp/arQpmktpwgl07CjLckg9nxIpRDcj0p+qqpjm3QV3zBUbKmB18G94yGgi/qXUQrYP1sB0sCQ==" length="749918"/>
-    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.19.10.1-von-1.19.7.delta" sparkle:deltaFrom="1.19.7" type="application/octet-stream" sparkle:edSignature="d+Uuou95jXRmxniZzUvwH/kqlKWgRp6h2IRmNUxUYPl6PFizFatQ+9tSmz7T1py5zTzHMXKeYIHSioY3TEL7AA==" length="822618"/>
-    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.19.10.1-von-1.19.6.delta" sparkle:deltaFrom="1.19.6" type="application/octet-stream" sparkle:edSignature="+J9Yqy+VypycGqac2+rc8FckDBWCkdRsorlpkDVd3YrXSL/SPpzdA3qZZHsRTK1hufiV/UZxIBEhwu24Al/GCQ==" length="818218"/>
-    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.19.10.1-von-1.19.5.delta" sparkle:deltaFrom="1.19.5" type="application/octet-stream" sparkle:edSignature="677z1otGYXLXECZ1AnTmoyS2QnmGterLgPNmL5Y7N+GDxl8A+AKCMRfLaakXGcK2Rl4CTYFL7RU9591a4sfnDQ==" length="817914"/>
   </sparkle:deltas>
 </item>
 </channel>
