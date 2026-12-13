@@ -5,6 +5,23 @@
 <description>Updates für Jarvis (Agentur Akkus)</description>
 <language>de</language>
 <item>
+  <title>Jarvis 1.23.0 (Testfassung)</title>
+  <pubDate>Sun, 13 Dec 2026 05:49:31 GMT</pubDate>
+  <sparkle:version>1.23.0.1</sparkle:version>
+  <sparkle:shortVersionString>1.23.0</sparkle:shortVersionString>
+  <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+  <sparkle:channel>test</sparkle:channel>
+  <description><![CDATA[<h3>Neu (wie Release 10 des Admins der Website)</h3><ul><li><b>Postfach, Neue Mail:</b> Knopf „Neue Mail“ oben im Postfach. In drei Schritten: Von welcher Adresse? An wen? Mail schreiben. Mit bis zu 10 Anhängen (zusammen 10 MB).</li><li><b>Antworten mit Anhang:</b> Beim Antworten lassen sich jetzt Dateien anhängen.</li><li><b>Entwürfe:</b> Neue Ansicht „Entwürfe“ mit Vorschlägen aus dem API-Zugang oder der KI. Im Vorschlag „Bearbeiten“ und „Senden“, „Vorschlag verwerfen“ im Menü ⋯. Gesendet wird nur, wenn ihr es freigebt.</li><li><b>Meine Signatur:</b> Unter „Postfächer verwalten“ seht ihr eure Signatur als Beispiel-Mail, hell oder dunkel. Ändern geht nicht. Beim Schreiben aus „Nur für mich“ steht, dass die Signatur angehängt wird.</li><li><b>Erinnerung an fehlende Unterlagen:</b> In „Heute“ mit „Ansehen“. Ihr seht die fertige Mail und wählt „Jetzt senden“ oder „Nicht senden“. Die Regel steht in Einstellungen unter Firma, Automatik.</li><li><b>Zustell-Protokoll:</b> Mails, die nicht ankamen, stehen in „Heute“ mit „Akte“ und „Erledigt“. In der Akte steht im Verlauf, ob jede Mail zugestellt wurde. In der Automatik gibt es „Mit Brevo verbinden“.</li></ul><h3>Bleibt erhalten</h3><ul><li>Alles aus 1.22.0, alle Einstellungen, Freigaben, Protokolle und die Anmeldung. Das Anmeldefenster ist unverändert.</li></ul>]]></description>
+  <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.23.0.1.zip" type="application/octet-stream" sparkle:edSignature="xvtHkwLrpPwSIbo0sTyrrAltJWr9uTqNHPsNaZYUEcUUqvgPrOqTnnN2MLJZIAzbVrlBEzz0AWSQ4fnmPr3MAA==" length="11771054"/>
+  <sparkle:deltas>
+    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.23.0.1-von-1.22.0.1.delta" sparkle:deltaFrom="1.22.0.1" type="application/octet-stream" sparkle:edSignature="oq8K+fha+ZkB4CxaObiI1C6/cLE+x5qjjXfR7cttuzl/vJ0Pb+aVDGLDUG5lqJgOgeyHf7fOEoxb4Oo95zoJBQ==" length="879550"/>
+    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.23.0.1-von-1.21.3.1.delta" sparkle:deltaFrom="1.21.3.1" type="application/octet-stream" sparkle:edSignature="B8pRnQ6qYHqJY0/q0Yl3YLgHjvC4RonV7E+H1u0eYZIqv9NWRVG54seejrnVLz6YIC1CZvGVfhnrGiIGXhi6Bg==" length="1176198"/>
+    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.23.0.1-von-1.21.2.1.delta" sparkle:deltaFrom="1.21.2.1" type="application/octet-stream" sparkle:edSignature="rEFQJiPFw2qMrPb6wkQFjrBDkNU0/ixFEuyPm+Rodn76l8uvksIs9wO9FNF32hg1Pd8BxKa6skRCVN6tWg50DA==" length="1174162"/>
+    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.23.0.1-von-1.21.1.3.delta" sparkle:deltaFrom="1.21.1.3" type="application/octet-stream" sparkle:edSignature="ssSzgXK2OTIXAvViiKL14vbLbprebXdAVDLNVhY3Pgmy3xz0xCtJJ9mZvLVrOYVFkZQNaXcmIWi9RFZqOVp3AQ==" length="1224402"/>
+    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.23.0.1-von-1.21.1.2.delta" sparkle:deltaFrom="1.21.1.2" type="application/octet-stream" sparkle:edSignature="XTTNX6hoR8HNdXZx0iwpaDNepI3mMl21++ttWWpJOeC/rsCWtdvID4b6i66nlOwJCxYopGu88r16RkNPXkPWBA==" length="1222270"/>
+  </sparkle:deltas>
+</item>
+<item>
   <title>Jarvis 1.22.0 (Testfassung)</title>
   <pubDate>Thu, 10 Dec 2026 15:52:28 GMT</pubDate>
   <sparkle:version>1.22.0.1</sparkle:version>
@@ -240,23 +257,6 @@
     <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.19.10.1-von-1.19.7.delta" sparkle:deltaFrom="1.19.7" type="application/octet-stream" sparkle:edSignature="d+Uuou95jXRmxniZzUvwH/kqlKWgRp6h2IRmNUxUYPl6PFizFatQ+9tSmz7T1py5zTzHMXKeYIHSioY3TEL7AA==" length="822618"/>
     <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.19.10.1-von-1.19.6.delta" sparkle:deltaFrom="1.19.6" type="application/octet-stream" sparkle:edSignature="+J9Yqy+VypycGqac2+rc8FckDBWCkdRsorlpkDVd3YrXSL/SPpzdA3qZZHsRTK1hufiV/UZxIBEhwu24Al/GCQ==" length="818218"/>
     <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.19.10.1-von-1.19.5.delta" sparkle:deltaFrom="1.19.5" type="application/octet-stream" sparkle:edSignature="677z1otGYXLXECZ1AnTmoyS2QnmGterLgPNmL5Y7N+GDxl8A+AKCMRfLaakXGcK2Rl4CTYFL7RU9591a4sfnDQ==" length="817914"/>
-  </sparkle:deltas>
-</item>
-<item>
-  <title>Jarvis 1.19.9 (Testfassung)</title>
-  <pubDate>Tue, 08 Dec 2026 18:01:24 GMT</pubDate>
-  <sparkle:version>1.19.9.1</sparkle:version>
-  <sparkle:shortVersionString>1.19.9</sparkle:shortVersionString>
-  <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-  <sparkle:channel>test</sparkle:channel>
-  <description><![CDATA[<h3>Neu</h3><ul><li><b>Störungen als Insel oben im Fenster,</b> wie im Admin der Website: Fällt ein Dienst aus (zum Beispiel das Postfach), schwebt oben mittig eine schwarze Insel mit rotem Punkt, Name und mitlaufender Dauer („12 Min.“). Ein Klick zeigt den Grund und „Ansehen“. Läuft der Dienst wieder, wird sie kurz grün („Postfach läuft wieder“) und verschwindet. Meldet sich die stündliche Prüfung über 2 Stunden nicht, wird sie gelb. Sonst ist nichts zu sehen.</li><li><b>Stand der Dienste:</b> alle Dienste mit Läuft, Gestört seit … oder Noch nicht geprüft, „Zuletzt geprüft …“ und der Verlauf der Störungen. Zu finden über die Insel, über Einstellungen → Konto und über die Mitteilungen „Dienst gestört“ und „Dienst läuft wieder“. Bei einer Störung trägt das Logo oben links einen roten Punkt.</li><li><b>Einstellungen → Sicherheit:</b> wo und auf welchen Geräten du angemeldet bist. Oben „In Ordnung“ oder „1 Sache offen“ mit der letzten Anmeldung. Neues Gerät oder neues Land fragt „Warst du das?“: „Ja, ich“ bestätigt, „Nein, abmelden“ meldet nach einer Rückfrage alle anderen Geräte ab und führt zum neuen Passwort. Dazu das Team (letzte Anmeldung, ungefährer Ort, Zahl der Geräte), deine angemeldeten Geräte mit „Abmelden“ und der Verlauf nach Tagen. Aktualisiert sich von selbst.</li><li><b>Einstellungen → KI-Zugang:</b> neuer Token „System“ für die stündliche Prüfung (kann nur den Stand melden). Mitteilungen: neue Arten „Dienst gestört“ und „Dienst läuft wieder“.</li></ul><h3>Das müsst ihr tun</h3><ul><li>Nichts. Die Insel erscheint nur, wenn wirklich etwas gestört ist.</li></ul><h3>Bleibt erhalten</h3><ul><li>Alle Einstellungen, Freigaben, Protokolle und die Anmeldung. Jarvis zeigt sich im Anmelde-Verlauf als „Mac, Jarvis-App“, eine Jarvis-Anmeldung gilt also nicht bei jedem Start als neues Gerät.</li></ul><h3>Nicht getestet</h3><ul><li>Echte Störung von n8n (die Insel wurde mit Testwerten in den Selbsttests geprüft, nicht mit einer echten Meldung).</li><li>„Nein, abmelden“ und neues Passwort gegen den Server: dabei würden echte Sitzungen beendet.</li></ul>]]></description>
-  <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.19.9.1.zip" type="application/octet-stream" sparkle:edSignature="uwHI6aowaQA2jJEuMnL0uec0mnkFIrZ7YZ7TI+zTpTejuMfLrgwcCZ3XR2pcqPzXi148jupaLfQjDG5Dw38eCw==" length="10505949"/>
-  <sparkle:deltas>
-    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.19.9.1-von-1.19.8.delta" sparkle:deltaFrom="1.19.8" type="application/octet-stream" sparkle:edSignature="yr+/fZYN1xsOXHUnmKX3/BEpyfFL6kQVsfqFQoTJ1PxhnyRpavoIVHpHCcbws+naUV77xRUzqpiF6SOYp1jYCQ==" length="760582"/>
-    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.19.9.1-von-1.19.7.delta" sparkle:deltaFrom="1.19.7" type="application/octet-stream" sparkle:edSignature="gH06Yjuppr9NC5GgIk7j0m8Nbs0xhGT/sq6Jt4TJK+2Ze47/+oqOo479YjLxfii2rYyKW87YmADQYbR6lHdlBA==" length="822406"/>
-    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.19.9.1-von-1.19.6.delta" sparkle:deltaFrom="1.19.6" type="application/octet-stream" sparkle:edSignature="DLz0l2PEdKe92pLXOVkbNnoJ+SLbf2ebnvYOyyKKO2/keVU1cEligJaU/fxVHKhm2HvFk3/H8MHg9arojQ/7BA==" length="821374"/>
-    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.19.9.1-von-1.19.5.delta" sparkle:deltaFrom="1.19.5" type="application/octet-stream" sparkle:edSignature="h91bm+pts/f87d4rpLENcbHuV6Bk3VbqQALjBHutgurJRkGua6nzreazP+/14tI7JqWhifJUv/UUn6YDoo5ADw==" length="817310"/>
-    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.19.9.1-von-1.19.4.delta" sparkle:deltaFrom="1.19.4" type="application/octet-stream" sparkle:edSignature="xwa/FxsR8ynp6yysvWpQodk75YRtTvdaLcOZCh1p13UDAjOpbAu37x915C0HI3jza3ixE1bsvzqJDFr1IMCwAA==" length="822666"/>
   </sparkle:deltas>
 </item>
 </channel>
