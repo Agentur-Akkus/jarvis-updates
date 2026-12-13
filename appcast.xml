@@ -6,6 +6,23 @@
 <language>de</language>
 <item>
   <title>Jarvis 1.24.0 (Testfassung)</title>
+  <pubDate>Sun, 13 Dec 2026 11:51:56 GMT</pubDate>
+  <sparkle:version>1.24.0.3</sparkle:version>
+  <sparkle:shortVersionString>1.24.0</sparkle:shortVersionString>
+  <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+  <sparkle:channel>test</sparkle:channel>
+  <description><![CDATA[<h3>Neu</h3><ul><li><b>Dunkelmodus:</b> Jarvis gibt es jetzt hell, dunkel oder „Wie System“ (folgt macOS, auch dem Wechsel am Abend). Einstellen unter Einstellungen › Für mich › Darstellung oder schneller unten links über dein Profilbild. Farben wie der Dunkelmodus im Admin der Website. Dokumente wie Berichte und Briefe bleiben hell wie Papier, das Anmeldefenster bleibt unverändert hell.</li><li><b>Einstellungen neu geordnet:</b> „Einstellungen“ öffnet zuerst eine Übersicht mit vier Feldern: Für mich, Team, Für alle (früher „Firma“) und Technik, jedes mit einem Satz, was drin ist. Ein Klick öffnet die Gruppe, „‹ Übersicht“ führt zurück. In „Für mich“ steht links „Dieser Mac“ (Darstellung, Diktat, Meetings) und rechts „Mein Konto“ (Termine, Unterschrift, Sicherheit, Konto). „Termine“ fasst Kalender und Mitteilungen zusammen.</li><li><b>Schriftgröße:</b> Unter Einstellungen › Ich › Darstellung, Karte „Lesbarkeit“: Normal, Groß oder Sehr groß. Schrift, Knöpfe, Abstände und Fenster wachsen mit, auch Kalender, Live-Fenster, Diktat-Hinweise, Berichte und Mails, hell wie dunkel. Ab „Groß“ sind graue Hinweise kräftiger.</li><li><b>Tastenkürzel für die Schrift:</b> ⌘ + und ⌘ − wechseln eine Stufe, ⌘ 0 setzt auf Normal (Menü Darstellung).</li></ul><h3>Bleibt erhalten</h3><ul><li>Alles aus 1.23.0, alle Einstellungen, Freigaben, Protokolle und die Anmeldung. Das Anmeldefenster ist unverändert, auch bei großer Schrift.</li></ul>]]></description>
+  <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.24.0.3.zip" type="application/octet-stream" sparkle:edSignature="rbEvXhZME8Y5xWjL+R3XfBLC+De4+XvigMR8cbEuzqLq9MiluN5n96Kv8/hX56JiZDTNPeA2WJCzFMuCIkbQCQ==" length="12015881"/>
+  <sparkle:deltas>
+    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.24.0.3-von-1.24.0.2.delta" sparkle:deltaFrom="1.24.0.2" type="application/octet-stream" sparkle:edSignature="z2BpUnzD4PIg/NFBElOrHDCAwXtEX52pcyQdqFQstZiMKEpuQg+t3jbjRe/IhchNoiskwMXZcQ6sF9kiinDECw==" length="1033990"/>
+    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.24.0.3-von-1.24.0.1.delta" sparkle:deltaFrom="1.24.0.1" type="application/octet-stream" sparkle:edSignature="w+asDQdNGKAH8QFXQ5Oi7/XZD+l93cc4WeHLk72y8Ezd8TlE5ip0Vk/d7kVmbryQGsLQQ35TqO3/PBvDEVKkCg==" length="1459358"/>
+    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.24.0.3-von-1.23.0.1.delta" sparkle:deltaFrom="1.23.0.1" type="application/octet-stream" sparkle:edSignature="/bbnmOyV3za1qdWwvbfDalhNOz4yir/NBT0c30kGY3QvTMwOOSJqRz1kiNAK9yVeMhgfsTcz3CJc2LeEsQ8LCg==" length="1917494"/>
+    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.24.0.3-von-1.22.0.1.delta" sparkle:deltaFrom="1.22.0.1" type="application/octet-stream" sparkle:edSignature="cu+sYi7/6+Ts758ugZLRGw3/5cjra8isjHLcb5+IjL9Ebxda9jdNOl6MbtKbPCFIyBkfOQOkAqjjNBSfM79xDQ==" length="2009150"/>
+    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.24.0.3-von-1.21.3.1.delta" sparkle:deltaFrom="1.21.3.1" type="application/octet-stream" sparkle:edSignature="UuvgnvO1YvC8UKGiig45lJWChIN0Lm81GZWdpwKuVS4h9QCBVewpXWv+iAFklFR5MI9hz2SldkoiIByOoFS/Cg==" length="2138374"/>
+  </sparkle:deltas>
+</item>
+<item>
+  <title>Jarvis 1.24.0 (Testfassung)</title>
   <pubDate>Sun, 13 Dec 2026 09:02:53 GMT</pubDate>
   <sparkle:version>1.24.0.2</sparkle:version>
   <sparkle:shortVersionString>1.24.0</sparkle:shortVersionString>
@@ -240,23 +257,6 @@
     <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.19.13.1-von-1.19.10.1.delta" sparkle:deltaFrom="1.19.10.1" type="application/octet-stream" sparkle:edSignature="4Dwc98fxDYgBhWLTxgNXfZ2gc6WBRrDNIgIY+FgqHDSMp8ztWsrSB+vV/lpaw+xQZ/4ZotKorp9A9v4xTRiiCw==" length="972278"/>
     <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.19.13.1-von-1.19.9.1.delta" sparkle:deltaFrom="1.19.9.1" type="application/octet-stream" sparkle:edSignature="0j/51p55/qNNfGoy0t0XW1dF+cid/iBUp7QHPLK4+vXPO10xye61Dmrth+C0eUjMcoKgwjSX/EmY6uJa43h+CQ==" length="978486"/>
     <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.19.13.1-von-1.19.8.delta" sparkle:deltaFrom="1.19.8" type="application/octet-stream" sparkle:edSignature="2owZmEXhuTfZjPugxtiMwHvoUshm8EqwIjw3zfA56PD2Ws5ThuS8ZkVXxk5HxsI5chfuix3PSRnVfFB0ud5HAw==" length="1093074"/>
-  </sparkle:deltas>
-</item>
-<item>
-  <title>Jarvis 1.19.12 (Testfassung)</title>
-  <pubDate>Tue, 08 Dec 2026 18:44:45 GMT</pubDate>
-  <sparkle:version>1.19.12.1</sparkle:version>
-  <sparkle:shortVersionString>1.19.12</sparkle:shortVersionString>
-  <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-  <sparkle:channel>test</sparkle:channel>
-  <description><![CDATA[<h3>Neu</h3><ul><li>Der Anmelden-Knopf ist wieder genau so breit wie bis 1.19.10 (in 1.19.11 war er etwas schmaler).</li><li><b>Echte Verbindungsprüfung im Anmeldefenster (Variante C).</b> Unten steht jetzt ein Schloss mit „Sicher verbunden mit Agentur Akkus“, wenn alles stimmt. Sonst ein offenes Schloss mit dem Grund und „Erneut prüfen“. Jarvis erkennt offenes WLAN ohne Passwort, veraltete WEP-Verschlüsselung, ein fremdes Zertifikat (die Verbindung wird mitgelesen), WLAN-Anmeldeseiten wie im Hotel oder Zug und fehlendes Internet. Geprüft wird beim Öffnen und sofort, wenn sich das Netz ändert.</li><li><b>Warnung vor dem Anmelden in einem unsicheren Netz:</b> „Vorsicht: Das Netzwerk ist unsicher“ mit dem Grund, „Abbrechen“ und „Trotzdem anmelden“. Bis zur Antwort verlässt nichts den Mac.</li><li><b>Wer sich trotzdem anmeldet,</b> bekommt im Admin unter Einstellungen → Sicherheit den Eintrag „Anmeldung in unsicherem Netzwerk“ mit dem Grund und einen Push aufs Handy. Ein WLAN-Name wird nie gespeichert.</li></ul><h3>Bleibt erhalten</h3><ul><li>Alles aus 1.19.11.</li></ul><h3>Nicht getestet</h3><ul><li>Ein echtes offenes WLAN und ein echter mitlesender Proxy (die Einordnung ist mit Selbsttests geprüft).</li></ul>]]></description>
-  <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.19.12.1.zip" type="application/octet-stream" sparkle:edSignature="A3dmcAej23yDPyq4rhXB6XYgP2wH806I7DgQmuur61kxU4OqH1ablK3WkGRTQTxiNVpIl/3jTNtlc2ahJ0zZCA==" length="10528989"/>
-  <sparkle:deltas>
-    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.19.12.1-von-1.19.11.1.delta" sparkle:deltaFrom="1.19.11.1" type="application/octet-stream" sparkle:edSignature="qRu3UwUv0fVKCRwzp4Mwr9SmLtzsuf3y3IxqV3WKrU+cOFdw1CnQq6NLbEElt2tVf4JQtURjC2KPtjzAVrqiDA==" length="718758"/>
-    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.19.12.1-von-1.19.10.1.delta" sparkle:deltaFrom="1.19.10.1" type="application/octet-stream" sparkle:edSignature="oYIl/P0zaKIwe6EsiqahbFv4X1iFiGxm6KjH+nD6DiE7PISfHPnVXvvriKrGe+7Mtq/Mhl9XNmAE6pZDeGy6DA==" length="718790"/>
-    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.19.12.1-von-1.19.9.1.delta" sparkle:deltaFrom="1.19.9.1" type="application/octet-stream" sparkle:edSignature="vh7CZrJGxp0sIQjTlfpIxc9j6SjOaorKvsLQ9MGnQEcFmar5x1HesmVK58+yKFTcyr8RbOKiJBnU5Il0rpZ/Ag==" length="716442"/>
-    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.19.12.1-von-1.19.8.delta" sparkle:deltaFrom="1.19.8" type="application/octet-stream" sparkle:edSignature="DEHbvU53Qd+nKSZRQzMPeqMqEO+jmdTEgFsYIUTBF0HuiJSdvY6sVITVwfY8RB9vSjuKA7d1VuHfyYTeR+8wBg==" length="838494"/>
-    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.19.12.1-von-1.19.7.delta" sparkle:deltaFrom="1.19.7" type="application/octet-stream" sparkle:edSignature="7CuO81QbzO7MF7q6PUzrngwSjAE5a2MJ1eFK1lXUwGETbbZ2DYbZSX2tJFnfblbOUAs95nQzFI/gCK0691XuAg==" length="878570"/>
   </sparkle:deltas>
 </item>
 </channel>
