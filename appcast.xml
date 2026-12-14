@@ -5,6 +5,23 @@
 <description>Updates für Jarvis (Agentur Akkus)</description>
 <language>de</language>
 <item>
+  <title>Jarvis 1.25.0 (Testfassung)</title>
+  <pubDate>Mon, 14 Dec 2026 08:54:35 GMT</pubDate>
+  <sparkle:version>1.25.0.1</sparkle:version>
+  <sparkle:shortVersionString>1.25.0</sparkle:shortVersionString>
+  <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+  <sparkle:channel>test</sparkle:channel>
+  <description><![CDATA[<h3>Neu</h3><ul><li><b>Weniger doppelte Personen im Protokoll:</b> Spricht dieselbe Person im Meeting mal auf dem einen, mal auf dem anderen Platz der Erkennung, legt Jarvis beide nach dem Meeting per Stimmabdruck zusammen. Aus „Person 2“ und „Person 4“ wird wieder eine Person. Im Test mit 60 freien Aufnahmen stimmte die Personenzahl in 56 statt 54 Fällen, zu viele Personen gab es nur noch in 3 statt 6.</li><li><b>Kurze Einwürfe sind keine neue Person:</b> Eine Stimme zählt erst ab 3 Sekunden Sprache als eigene Person. Ein kurzes „Ja“ auf einem freien Platz macht keine „Person 5“ mehr. Ebenso schneidet Jarvis einen Satz erst, wenn die andere Stimme mindestens eine Sekunde am Stück spricht.</li><li><b>Vergebene Namen bleiben getrennt:</b> Zwei Plätze, denen du verschiedene Namen gegeben hast, werden nie zusammengelegt.</li><li><b>Dein Echo ist nicht mehr „Person 3“:</b> Kommt deine eigene Stimme über die Gegenstelle zurück, erkennt Jarvis am Zeitversatz, welches Stück das Echo ist, und lässt dich unter deinem Namen stehen.</li><li><b>Richtige Zahl im Bericht:</b> Die Kopfzeile zählt „Weitere Person“ nicht mehr als Teilnehmer mit.</li><li><b>Kennzahlen nur lokal:</b> Jarvis merkt sich je Meeting nur Zahlen zur Erkennung (wie viele Plätze, wie ähnlich), damit wir die Schwellen später nachprüfen können. Kein Ton, kein Text, kein Stimmabdruck wird gespeichert oder verschickt.</li></ul><h3>Das müsst ihr tun</h3><ul><li>Nichts. Beim ersten Start lädt Jarvis einmalig das Stimmabdruck-Modell (etwa 22 MB, ab macOS 15). Unter macOS 14 bleibt alles wie bisher.</li></ul><h3>Bleibt erhalten</h3><ul><li>Alles aus 1.24.0, alle Einstellungen, Freigaben, Protokolle und die Anmeldung. Das Anmeldefenster ist unverändert.</li></ul>]]></description>
+  <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.25.0.1.zip" type="application/octet-stream" sparkle:edSignature="E1C7WOdvr0wKlra8JWU67XTuMFfojmJjt2JuSk9FiulbxDteMOvxmdHqgc0eet0oYLlU72RCkSglpQ8kfNlFCg==" length="12155868"/>
+  <sparkle:deltas>
+    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.25.0.1-von-1.24.0.4.delta" sparkle:deltaFrom="1.24.0.4" type="application/octet-stream" sparkle:edSignature="wH3aEd8bBXCMrQXozfalmITcpRBAihcjKJUBf4jeiVMkRIP+dtedNrdYIcT/I7FbUD6KyzJYJQhRm9UUj5OoBg==" length="1404998"/>
+    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.25.0.1-von-1.24.0.3.delta" sparkle:deltaFrom="1.24.0.3" type="application/octet-stream" sparkle:edSignature="To1ROyksbEv68aQ2b8C4yXyALmw40+T57hei5Z2yWegfWAHixv2P01sAP/6pJVKz5CtYxbSLMdfJz1SNraYdAw==" length="1138422"/>
+    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.25.0.1-von-1.24.0.2.delta" sparkle:deltaFrom="1.24.0.2" type="application/octet-stream" sparkle:edSignature="CNMDJ8ohuVTeNqwF4GY2cry6NAMWmhHyKdVM5vVJo6MpE5+b64ROrXuOrU/yD+jKECo21/gwnXqXMguI2do7AA==" length="1395034"/>
+    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.25.0.1-von-1.24.0.1.delta" sparkle:deltaFrom="1.24.0.1" type="application/octet-stream" sparkle:edSignature="VwZ/Wsm8LvVfo+j9QOU7iN+ixw3B4X8PQDA+57CrVt6vjXK1mF9YqbNXJ3P8alCukgMvnFWVyF74BAQF0X8SAA==" length="1672726"/>
+    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.25.0.1-von-1.23.0.1.delta" sparkle:deltaFrom="1.23.0.1" type="application/octet-stream" sparkle:edSignature="GhJGuZQ8n2ynVFYpq896e7yxkd+uHIDA9YIn+DP1grZdhpNp/SDo2Lj6WrqACf4jnHsJqjw6kkpm2k2Q7mIeCg==" length="2108330"/>
+  </sparkle:deltas>
+</item>
+<item>
   <title>Jarvis 1.24.0 (Testfassung)</title>
   <pubDate>Sun, 13 Dec 2026 15:18:49 GMT</pubDate>
   <sparkle:version>1.24.0.4</sparkle:version>
@@ -240,23 +257,6 @@
     <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.19.16.1-von-1.19.12.1.delta" sparkle:deltaFrom="1.19.12.1" type="application/octet-stream" sparkle:edSignature="dvRSqSUuV9oU/vh2Etg1SUPwDFwIzWilNNhRaM7Coibt1JDpefaJ873frvkyr11lFIa0YVxFOEI7Ykfy67j/BQ==" length="1281434"/>
     <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.19.16.1-von-1.19.11.1.delta" sparkle:deltaFrom="1.19.11.1" type="application/octet-stream" sparkle:edSignature="Xc1IcaqJyTmdgxiR4hLjd+UfcHTjh7w0tNBAEY80vXgBw86tbNBxg6dVzLgQyIGocs6zF2ObPTjYB3NDDNYQAw==" length="1325606"/>
     <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.19.16.1-von-1.19.10.1.delta" sparkle:deltaFrom="1.19.10.1" type="application/octet-stream" sparkle:edSignature="emoWhT/rx2duPjmIRcKbx4qJqrqj85tdD5PECiomrmyyQiIL5Nd7MyBRkzbt0Cd8UYgJ+PTUWXuefmeF3/jhAQ==" length="1324882"/>
-  </sparkle:deltas>
-</item>
-<item>
-  <title>Jarvis 1.19.14 (Testfassung)</title>
-  <pubDate>Tue, 08 Dec 2026 19:34:18 GMT</pubDate>
-  <sparkle:version>1.19.14.1</sparkle:version>
-  <sparkle:shortVersionString>1.19.14</sparkle:shortVersionString>
-  <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-  <sparkle:channel>test</sparkle:channel>
-  <description><![CDATA[<h3>Neu</h3><ul><li><b>Profilbild am Kreis unten links:</b> Der Kreis zeigt dein eigenes Bild oder dein Teamfoto der Website. Beim Darüberfahren erscheint eine Kamera, ein Klick öffnet ein kleines Fenster mit Zuschnitt. Ein Foto lässt sich auch direkt auf das Konto ziehen. „Teamfoto wiederherstellen“ bringt das Teamfoto zurück.</li><li>Bilder der anderen Admins aktualisieren sich live.</li></ul><h3>Bleibt erhalten</h3><ul><li>Alles aus 1.19.13, alle Einstellungen, Freigaben, Protokolle und die Anmeldung. Das Anmeldefenster ist unverändert.</li></ul>]]></description>
-  <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.19.14.1.zip" type="application/octet-stream" sparkle:edSignature="5AHGzoa8Tu36S5JQtnZwDwi/b5Y2whRSAmZxrAQEkF0Sxlojpc5MgJZ6PZemtYYQu1Xu0pdGTrOII3xtPLjmCw==" length="10723622"/>
-  <sparkle:deltas>
-    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.19.14.1-von-1.19.13.1.delta" sparkle:deltaFrom="1.19.13.1" type="application/octet-stream" sparkle:edSignature="+J7k28t35UAyliNTyw5e8k0CoSwV+/Px5vF3pw1a0q7C6xPZcKOznkPQdrC8SFlISmGKIJ2763SSNYVi6uQXAA==" length="1034954"/>
-    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.19.14.1-von-1.19.12.1.delta" sparkle:deltaFrom="1.19.12.1" type="application/octet-stream" sparkle:edSignature="+/eJ2lGluhxz3fPyd/G2mIefN9F3KZ46AZxFYPG+Y9XKlXNvfkB4OF8iRHUoZPWnhoWiEsmZvzh5wfE2uWSUBw==" length="1268814"/>
-    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.19.14.1-von-1.19.11.1.delta" sparkle:deltaFrom="1.19.11.1" type="application/octet-stream" sparkle:edSignature="JfPz6Q9dFbofW6yzpeWptzrBrF078/kEf43868+TLr+XsQozeJd3VXwm6XgsEPbJRRw8Hba/HYFix3m6H2qoDA==" length="1300562"/>
-    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.19.14.1-von-1.19.10.1.delta" sparkle:deltaFrom="1.19.10.1" type="application/octet-stream" sparkle:edSignature="Ghnm6RJFWhUuBM4XugIKKhdXvWE94cu0hpbh7ZetSWAXIAjWLCKxmaJpttsnh2NetntTjmk3S0VI3XDlCJNSCA==" length="1306410"/>
-    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.19.14.1-von-1.19.9.1.delta" sparkle:deltaFrom="1.19.9.1" type="application/octet-stream" sparkle:edSignature="Z0KAPOPmMnjExo7Ydd1nIfz22gtPV8bd/Jyz4qCvnbGMV/u4seKIu13D5UOhy4Tr6dhwYohRsOYgturs4j/lAQ==" length="1304750"/>
   </sparkle:deltas>
 </item>
 </channel>
