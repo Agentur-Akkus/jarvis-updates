@@ -6,6 +6,23 @@
 <language>de</language>
 <item>
   <title>Jarvis 1.25.0 (Testfassung)</title>
+  <pubDate>Mon, 14 Dec 2026 12:21:34 GMT</pubDate>
+  <sparkle:version>1.25.0.3</sparkle:version>
+  <sparkle:shortVersionString>1.25.0</sparkle:shortVersionString>
+  <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+  <sparkle:channel>test</sparkle:channel>
+  <description><![CDATA[<h3>Neu</h3><ul><li><b>Meeting-Links auf agentur-akkus.com:</b> „Link kopieren“ und „Beitreten“ führen in den Meetingraum auf agentur-akkus.com/meeting/raum/, nicht mehr auf die Testseite.</li><li><b>Abkürzungen unter dem Drehring in zwei Reihen à 3:</b> „3 Std.“ steht nicht mehr allein in einer zweiten Zeile.</li></ul>]]></description>
+  <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.25.0.3.zip" type="application/octet-stream" sparkle:edSignature="h4ZfZcyYNRJR7nuOsA8YNvhzQLgpWAt7iwJ6v619Dk+SWPt5nH5OMCTm05yYdWJBpFLcynRios5zVOpvFO6DAw==" length="12205472"/>
+  <sparkle:deltas>
+    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.25.0.3-von-1.25.0.2.delta" sparkle:deltaFrom="1.25.0.2" type="application/octet-stream" sparkle:edSignature="CWKGxOlgBwGWfQWhF+DypJciPg+tqoc41GUlWkQjy66WWRc9+J1AhvRlIEoufJ61D6nr6QPLispOW5bhHUUdCA==" length="523350"/>
+    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.25.0.3-von-1.24.0.5.delta" sparkle:deltaFrom="1.24.0.5" type="application/octet-stream" sparkle:edSignature="dKgOPZm/mgU8CriNVl7+kmueFJlY0eRxxsTmwXuogiM3+ms9/U0ii1GA1MTP4bgZI0zEnJm51qTRzDg+zo6ABQ==" length="1001302"/>
+    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.25.0.3-von-1.25.0.1.delta" sparkle:deltaFrom="1.25.0.1" type="application/octet-stream" sparkle:edSignature="k5kP9dV9P8B8wi1zkqH04sYbgZ6kZ4icIAiPCPhrOiNHXWRusCdlWpXrUjwL6Jxn84xpzUH0HNZz1ITj2ozXBA==" length="883814"/>
+    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.25.0.3-von-1.24.0.4.delta" sparkle:deltaFrom="1.24.0.4" type="application/octet-stream" sparkle:edSignature="5NNNdmXAtvUYL6bgU4ihTfH3sOMxj8ohddACx2Xd3D19zVmV7I8XyHCPDGuSNAes+BiRvzchzWYJi0Ahra8BBw==" length="1496802"/>
+    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.25.0.3-von-1.24.0.3.delta" sparkle:deltaFrom="1.24.0.3" type="application/octet-stream" sparkle:edSignature="Q9Vo+52xI9pTBR2Chm3aC8CNjSwrT/6vOLPxue1BC+jRcUJEp3aRsbeoBjitoifSr3bv70oL95fEdYTSHRyBAg==" length="1182670"/>
+  </sparkle:deltas>
+</item>
+<item>
+  <title>Jarvis 1.25.0 (Testfassung)</title>
   <pubDate>Mon, 14 Dec 2026 10:07:27 GMT</pubDate>
   <sparkle:version>1.25.0.2</sparkle:version>
   <sparkle:shortVersionString>1.25.0</sparkle:shortVersionString>
@@ -240,23 +257,6 @@
     <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.21.1.1-von-1.19.16.1.delta" sparkle:deltaFrom="1.19.16.1" type="application/octet-stream" sparkle:edSignature="loOb/dOBR2Jy/R3a+/ap5NYeQtMLgDBZ9xp15tS1Kzxnj406B6HXyQIjvd1Oztq3TLh/dpcENRNN6ytCs7mwCw==" length="1877482"/>
     <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.21.1.1-von-1.19.14.1.delta" sparkle:deltaFrom="1.19.14.1" type="application/octet-stream" sparkle:edSignature="7IfOI0XV78tn7dx7Gv3xivYyoPFL9wH8A2k42j0p9wjgWf285SGCdopO8uJx3uvaWiMFAH5z13rePcwX62H0Cw==" length="1885550"/>
     <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.21.1.1-von-1.19.13.1.delta" sparkle:deltaFrom="1.19.13.1" type="application/octet-stream" sparkle:edSignature="ZDHMjbX63nM6vqnbQ8zLxINN+ATXndb4tmMwkpflyChc4So2iqZYCK46HEYL8PEyCf73LRysG0f2ihazaYH1DQ==" length="1666898"/>
-  </sparkle:deltas>
-</item>
-<item>
-  <title>Jarvis 1.20 (Testfassung)</title>
-  <pubDate>Wed, 09 Dec 2026 16:37:56 GMT</pubDate>
-  <sparkle:version>1.20.1</sparkle:version>
-  <sparkle:shortVersionString>1.20</sparkle:shortVersionString>
-  <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-  <sparkle:channel>test</sparkle:channel>
-  <description><![CDATA[<h3>Neu</h3><ul><li><b>Aufbau wie die Website:</b> Das Menü hat jetzt dieselben Punkte in derselben Reihenfolge wie der Admin der Website: Dashboard, Jarvis, Postfach, Aufgaben, Kalender, Meetings | Chats, Bewerber, Schaufenster, Partner, Verträge | Wissen &amp; Unterlagen, Meeting-Handbuch, Infrastruktur, Einstellungen.</li><li><b>Meetings als eigener Menüpunkt:</b> Die Meetings aus dem Admin (Neues Meeting, Beitreten, Links) stehen unter „Meetings“ wie auf der Website. Unter „Jarvis → Live“ bleibt das Protokollieren.</li><li><b>Partner:</b> Zugänge der Partneragenturen anlegen, ändern, sperren, freigeben, Einladung schicken und löschen. Je Agentur die Kandidaten nach Bereich: übergebene öffnen ihre Akte, die übrigen den Entwurf mit allen Antworten.</li><li><b>Meeting-Handbuch:</b> Das interne Handbuch „Kooperation Ausland“ mit Ablauf, Rollen, Fragen nach Thema und Antworten wie auf der Website. Es wird beim Verlassen der Seite aus dem Speicher genommen.</li><li><b>Wissen &amp; Unterlagen:</b> Dieselben Einträge wie im Web-Menü (Alles auf einen Blick, Formulare &amp; Dokumente, Online-Anträge, Anerkennungs-Finder, Team-Wissen). Sie öffnen die Seite im Browser.</li><li><b>Infrastruktur als Seite:</b> Der Stand der Dienste ist eine eigene Seite im Menü (vorher ein Fenster). Die Insel oben und Mitteilungen führen dorthin.</li><li><b>Dashboard wie die Website:</b> Links „Als Nächstes“ mit „Im Team“ (neue Akten von Partnern, Bewerbungen prüfen, überfällige Rechnungen) und deinen Aufgaben, rechts „Warten auf Unterschrift“ über „Heute im Kalender“.</li></ul><h3>Bleibt erhalten</h3><ul><li>Alles aus 1.19.17, alle Einstellungen, Freigaben, Protokolle und die Anmeldung. Das Anmeldefenster ist unverändert.</li></ul><h3>Nicht getestet</h3><ul><li>Partner-Einladung gegen die echte Mail (Testseite nutzt dieselbe Funktion wie die Website).</li></ul>]]></description>
-  <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.20.1.zip" type="application/octet-stream" sparkle:edSignature="O1geQlZWfsgtb/tnW/gj6WJdPXK2jaFzYECuR9RqlczJdpgcGNvaeyDA40BJ1a/n85dONuMt07fWvRNgzxZkDA==" length="10795580"/>
-  <sparkle:deltas>
-    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.20.1-von-1.19.17.1.delta" sparkle:deltaFrom="1.19.17.1" type="application/octet-stream" sparkle:edSignature="lInfloQv2P3AVv+FKloTtXO0JMT+fTgqLkioncy2Qcl5dHny7UsQWooPLlXKI6QZyIZ7pwqgw/ViySo4JjLRAA==" length="713258"/>
-    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.20.1-von-1.19.16.1.delta" sparkle:deltaFrom="1.19.16.1" type="application/octet-stream" sparkle:edSignature="6e4m3oPKDsQQjqvl0w7bEwRZHw/E1ZLiFspbyVuNTfEOjTMDW+xBfFREF8FB0onhuMiwI0Fg9GdbiQgLBIgRBg==" length="1080694"/>
-    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.20.1-von-1.19.14.1.delta" sparkle:deltaFrom="1.19.14.1" type="application/octet-stream" sparkle:edSignature="lQ3MXunIZ9JQ4ptYRqkthkf/Gl91dJG3YpOTS8BxvTXX/FWws6u81KrHDxB7ncy6H9OQhw6+FJ84k0TAr715Bw==" length="1114902"/>
-    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.20.1-von-1.19.13.1.delta" sparkle:deltaFrom="1.19.13.1" type="application/octet-stream" sparkle:edSignature="h9FWD6WDAJsRmd0Q95guesBNoQrf0bZjb3ZHLenoME66PbihGlgsWG873aIHkD4lN90xNXaaWtv7gZ7hjeMGCg==" length="922902"/>
-    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.20.1-von-1.19.12.1.delta" sparkle:deltaFrom="1.19.12.1" type="application/octet-stream" sparkle:edSignature="1Z3eoZfwRplNJutgrVhviR165+3xmFqTSpWNMGDIpJjrodHz2xBntMyhlfNo3p/KbFxscwFiySec+LolCstIDQ==" length="1124838"/>
   </sparkle:deltas>
 </item>
 </channel>
