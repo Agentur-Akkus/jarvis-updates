@@ -5,6 +5,23 @@
 <description>Updates für Jarvis (Agentur Akkus)</description>
 <language>de</language>
 <item>
+  <title>Jarvis 1.26.0 (Testfassung)</title>
+  <pubDate>Fri, 18 Dec 2026 10:36:36 GMT</pubDate>
+  <sparkle:version>1.26.0.1</sparkle:version>
+  <sparkle:shortVersionString>1.26.0</sparkle:shortVersionString>
+  <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+  <sparkle:channel>test</sparkle:channel>
+  <description><![CDATA[<h3>Neu</h3><ul><li><b>Postfach neu gestaltet (wie auf der Website):</b> Die Liste teilt sich in „Jetzt dran“ und „Wartet auf Antwort“, bei einer Suche in „Treffer überall“. Rechts stehen Kontakt, Betreff und Postfach, darunter der Stand als Schritte (Neu, In Arbeit, Beantwortet, Erledigt) mit „Du bist dran“ oder „Hakan ist dran“, Zuweisen und Erledigt. Das Gespräch steht als Blasen: Kontakt links, wir rechts in Grün, Notizen in der Mitte. Frühere Mails mit demselben Kontakt stehen darüber, ein Klick öffnet sie. Unten antwortest du direkt im Feld (⌘↩ sendet), das Plus öffnet das große Fenster mit Anhängen und Vorlagen. Was gerade rausgeht oder hängt, steht als eigene Blase mit „Erneut senden“. Automatisierungen stehen als Satz: „Mails von … gehen immer an …“.</li><li><b>Postfach-Funktionen:</b> Gesendet, Ausgeblendet (Spam), Meine Entwürfe (werden von selbst gesichert), Suche über alles, Als neu markieren, Absender immer ausblenden, Weiterleiten, Kopie wie „Allen antworten“, Fett, Liste und Link, Senden 10 Sekunden rückgängig, Vorschläge beim Tippen von Adressen, Abwesenheit mit Vertretung, Postfach entfernen, Signatur auch aus Team-Postfächern, Push „Mail für dich“ öffnet die Mail.</li><li><b>Präsentation zum Angebot:</b> Im Angebot steht die Präsentation mit Seitenwahl und „Präsentation laden“ als PDF. Unter „Neu“ gibt es außerdem „Nur Präsentation“ ohne Angebot, mit „Zum Angebot machen“.</li><li><b>Geld:</b> Reiter Provisionen (Versicherungsprovision), Versicherung in der Auswertung, Zahlung an einem anderen Tag, Kasse im Kundenmenü, Pflegehelfer mit 3.000 €, „Erster Platz kostenlos“ als eigene Zeile im Angebot.</li><li><b>Schaufenster und Akten:</b> Startklar-Liste im Schaufenster, Abschnitt „Gebührenfrei“ in den Akten, Hinweise zum Dossier auf dem Dashboard.</li></ul><h3>Bleibt erhalten</h3><ul><li>Alles aus 1.25.1. Das Anmeldefenster ist unverändert.</li></ul>]]></description>
+  <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.26.0.1.zip" type="application/octet-stream" sparkle:edSignature="chRxJauIlcOBl2zByV8quC+b2KYLu0TV5KT7D0ult2JyJTJwk2DhOTWRMZuBRNyNdgDIBqq8znHwOmYK83wuDg==" length="12425306"/>
+  <sparkle:deltas>
+    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.26.0.1-von-1.25.1.1.delta" sparkle:deltaFrom="1.25.1.1" type="application/octet-stream" sparkle:edSignature="QNeLQKIcxIpJVBqPWU/eeAFFdoRQ5nxUS1TQ/m0TpNi4GcWuhz8wpukK0WW+y0RdfrlVmKm2vcH6xifWpRxbCg==" length="1425154"/>
+    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.26.0.1-von-1.25.0.5.delta" sparkle:deltaFrom="1.25.0.5" type="application/octet-stream" sparkle:edSignature="yc3L2CXRD7WjqNAn5/Ed/hFy9vgVMgOkOhKe5ezH531+ltbm82fPqhqYtrwH50AOzv1HT5Cv0ZU0ZXDgo49JDw==" length="1434546"/>
+    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.26.0.1-von-1.25.0.4.delta" sparkle:deltaFrom="1.25.0.4" type="application/octet-stream" sparkle:edSignature="Y9t+0ZEMGaYnkRCKIlCPHY4hV+iPOtVrbD0SqdP7pfZ7GY8p1E6VEfvTOSnn7zaXoRyzl/ucQbT+01EKg7qoDw==" length="1267658"/>
+    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.26.0.1-von-1.24.0.6.delta" sparkle:deltaFrom="1.24.0.6" type="application/octet-stream" sparkle:edSignature="jC7xEtx+FjZOdco+WAGj65JFANdPmc4IOq4BUsPW0uhifaqjOaxVD6A2uH9Wr6s1L09UaVFLWD1LRYpndg3GDw==" length="1833562"/>
+    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.26.0.1-von-1.25.0.3.delta" sparkle:deltaFrom="1.25.0.3" type="application/octet-stream" sparkle:edSignature="01qnCOa7CyqtU8LGJ8O21RVUOMw1VysLfqBwoRRTQq8K7tFZWitZbQynTFFk6oifBObgnW5f+nlkHIi3dCinBQ==" length="1451882"/>
+  </sparkle:deltas>
+</item>
+<item>
   <title>Jarvis 1.25.1 (Testfassung)</title>
   <pubDate>Fri, 18 Dec 2026 08:57:08 GMT</pubDate>
   <sparkle:version>1.25.1.1</sparkle:version>
@@ -238,23 +255,6 @@
     <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.22.0.1-von-1.21.1.3.delta" sparkle:deltaFrom="1.21.1.3" type="application/octet-stream" sparkle:edSignature="N8eRHNYo7Y1LWi2pNm2JQ0J4MnM15+4K11skkMmp/MtQwMdofC35O80u0vWocqjXMoJCeIvjKEoTWp6vj3hxDg==" length="1094802"/>
     <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.22.0.1-von-1.21.1.2.delta" sparkle:deltaFrom="1.21.1.2" type="application/octet-stream" sparkle:edSignature="RwM4lkzy3ZKOjRijyMgWBC0AHO7Kmt6sYmo+eKARwqt30wAg+MlDEExs6pV4fgaMTBBjWB1ChsVr/5+6FfjjDw==" length="1101082"/>
     <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.22.0.1-von-1.21.1.1.delta" sparkle:deltaFrom="1.21.1.1" type="application/octet-stream" sparkle:edSignature="DpdYXAxVY5VyPBykxo1PGT7OmlFMo7JwN0GkshJnktsKvXcDOXLM/lrS5S+8qS1dB2Ppq/JC4NxH8YlZaIaADQ==" length="1101782"/>
-  </sparkle:deltas>
-</item>
-<item>
-  <title>Jarvis 1.21.3 (Testfassung)</title>
-  <pubDate>Wed, 09 Dec 2026 19:52:16 GMT</pubDate>
-  <sparkle:version>1.21.3.1</sparkle:version>
-  <sparkle:shortVersionString>1.21.3</sparkle:shortVersionString>
-  <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-  <sparkle:channel>test</sparkle:channel>
-  <description><![CDATA[<h3>Verbessert</h3><ul><li><b>Partner-Überblick:</b> „Zuletzt“ zeigt die Einträge sofort, ohne jedes Mal wieder „Lädt …“.</li><li><b>Kundenakte, Überblick:</b> Automatische Einträge heißen wie im Verlauf „Automatisch“ mit Uhr statt „Notiz“ mit Stift.</li><li><b>Gastfamilien-Akte:</b> mehr Abstand zwischen dem Ablauf und der Reiterleiste.</li></ul><h3>Bleibt erhalten</h3><ul><li>Alles aus 1.21.2, alle Einstellungen, Freigaben, Protokolle und die Anmeldung. Das Anmeldefenster ist unverändert.</li></ul>]]></description>
-  <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.21.3.1.zip" type="application/octet-stream" sparkle:edSignature="W72hCACDNnmF33U9SMXycBx5xjbg6+1U9/xRUoHFiELFh0vY0Gym6ClNVV8C7Nh3GbUpNVAHB8OpbJqJUEgPBA==" length="11571910"/>
-  <sparkle:deltas>
-    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.21.3.1-von-1.21.2.1.delta" sparkle:deltaFrom="1.21.2.1" type="application/octet-stream" sparkle:edSignature="wTKpqVlQ8u0WwiGHq2N+YiKz8/dmcIT6FIvbZZugYkCljKA+y2J+pitYjILem0k1GCLl4o20P0N1XZ1+lXd9Ag==" length="435454"/>
-    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.21.3.1-von-1.21.1.3.delta" sparkle:deltaFrom="1.21.1.3" type="application/octet-stream" sparkle:edSignature="dpLXFUYeQYR+4WS2Q557NJMlvmwYutyUzg1+k6fnLX373E5E4uFQg/WDZpxNW8LV9OXqyVoTDge/BTWbyBVKDg==" length="772554"/>
-    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.21.3.1-von-1.21.1.2.delta" sparkle:deltaFrom="1.21.1.2" type="application/octet-stream" sparkle:edSignature="wkdUTNMRmONzXSYvxFA5otRMmKsCk20kIDPkNxCJRn3ZD5aPqzBgqtG3oJZyFtUvx1oZF72jvBDf2u4PcIYUDw==" length="773074"/>
-    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.21.3.1-von-1.21.1.1.delta" sparkle:deltaFrom="1.21.1.1" type="application/octet-stream" sparkle:edSignature="Nv+7fq+arg6/aBraUbFI+7zbt7sp7rx1OmpAT3sMjK5pwCEMwbsoOr9Q+53f+04jF5FlBF4X3xVlBkEOy5iEDg==" length="778038"/>
-    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.21.3.1-von-1.20.1.delta" sparkle:deltaFrom="1.20.1" type="application/octet-stream" sparkle:edSignature="z/jvCzlpk0x3e3i5bWwEsNJIJww/U0PTOZPdsn6P1f14s1fPWf6+RedobqHo8VrpA4B8pd7a79K8ULWhcc9zAw==" length="1604614"/>
   </sparkle:deltas>
 </item>
 </channel>
