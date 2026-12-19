@@ -5,6 +5,23 @@
 <description>Updates für Jarvis (Agentur Akkus)</description>
 <language>de</language>
 <item>
+  <title>Jarvis 1.29.0 (Testfassung)</title>
+  <pubDate>Sat, 19 Dec 2026 16:31:55 GMT</pubDate>
+  <sparkle:version>1.29.0.1</sparkle:version>
+  <sparkle:shortVersionString>1.29.0</sparkle:shortVersionString>
+  <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+  <sparkle:channel>test</sparkle:channel>
+  <description><![CDATA[<h3>Neu</h3><ul><li><b>Personen › Vorgemerkt:</b> Unter „Bewerber“ steht jetzt „Vorgemerkt“. Mit „Vormerken“ trägst du eine Mailadresse, einen Grund und auf Wunsch das Programm ein. Meldet sich die Person mit dieser Adresse an, ist ihre Akte sofort gebührenfrei. Offene Einträge stehen oben mit „Wartet“, benutzte mit „Benutzt“ und einem Knopf zur Akte. Löschen geht nur, solange der Eintrag unbenutzt ist, mit Rückfrage.</li><li><b>Neuer Grund „Arbeitgeber trägt die Kosten“</b> beim Schalter „Gebührenfrei“ in der Akte und beim Vormerken.</li><li><b>Geld › Auswertung: Woher das Geld kommt.</b> Deutschland zählt, was der Arbeitgeber an die deutsche Firma zahlt, Ausland, was der Partner an die Auslandsfirma zahlt. Bei „Beide“ zeigt eine kleine Tabelle unter dem Ring beide Firmen getrennt.</li><li><b>„Schon vermittelt“ je Person:</b> Gezählt wird der Betrag der wirklich vermittelten Personen, nicht mehr ein Anteil nach Plätzen. Das stimmt jetzt auch, wenn ein Angebot verschiedene Preise hat.</li><li><b>Einstellungen › Team:</b> Mitarbeiter und KI-Assistenten stehen getrennt. KI-Assistenten haben ein gestricheltes Bild und einen kurzen Hinweis und erscheinen nie in Auswahllisten wie Kalender, Termine oder Zuständig.</li></ul><h3>Bleibt erhalten</h3><ul><li>Alles aus 1.28.0. Das Anmeldefenster ist unverändert.</li></ul>]]></description>
+  <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.29.0.1.zip" type="application/octet-stream" sparkle:edSignature="o/sodvlSwEBQUqyG6J8aNfH73ub0j9PzgDf3xVOwnj9OXyTvNov89TFLL+uxWtNJ9Q1n8/sxwHH4M5XUKOaEBQ==" length="12531052"/>
+  <sparkle:deltas>
+    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.29.0.1-von-1.28.0.1.delta" sparkle:deltaFrom="1.28.0.1" type="application/octet-stream" sparkle:edSignature="9yOvA+aVICuU0AEK+FwfCOCR3b91tFo/e+J5iG8MmeXtM4RkpkuwKIn2z8eh6X5ibz9Se4ZwP5hUvpB3HJy3Aw==" length="1047934"/>
+    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.29.0.1-von-1.27.0.1.delta" sparkle:deltaFrom="1.27.0.1" type="application/octet-stream" sparkle:edSignature="dG+OBHgyuUyDAEMMM+TO+cQjlFRkKnvhmrKaoGjDexaWGkho3MB61iVRKbSCEJln7ZFWWWdDmeHgx+Hk3NrSAQ==" length="1162534"/>
+    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.29.0.1-von-1.26.0.1.delta" sparkle:deltaFrom="1.26.0.1" type="application/octet-stream" sparkle:edSignature="2McAAAxejOZcs/nDJPZY2WeRYUoSwgbkvyll50AJyeo9FrEKvWIB42krnQYbwLORkk4++OGbNQ4DoI+wo0k+BQ==" length="1175138"/>
+    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.29.0.1-von-1.25.1.1.delta" sparkle:deltaFrom="1.25.1.1" type="application/octet-stream" sparkle:edSignature="8rZlfcH84/twwnxSlZoVSCvhE7L2sFRhv1HJ7DgyHu5O7inPPtQI+0aLFGQRu+UMXoP/f9oYryApytWz+BV4DA==" length="1597342"/>
+    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.29.0.1-von-1.25.0.5.delta" sparkle:deltaFrom="1.25.0.5" type="application/octet-stream" sparkle:edSignature="S4mYlOa4YaOc7TJ+mtDpObgyk7VTaZnZYbVMNXzTiJsPfF11UBjnxEcYI6MvdOw1X/ulBxgDwzfyhcFQ3lPaDw==" length="1592322"/>
+  </sparkle:deltas>
+</item>
+<item>
   <title>Jarvis 1.28.0 (Testfassung)</title>
   <pubDate>Fri, 18 Dec 2026 16:33:10 GMT</pubDate>
   <sparkle:version>1.28.0.1</sparkle:version>
@@ -238,23 +255,6 @@
     <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.24.0.2-von-1.22.0.1.delta" sparkle:deltaFrom="1.22.0.1" type="application/octet-stream" sparkle:edSignature="DQSrOHP0Sh7h0KNpmL5wAuaR0FGCwMYmpz0/+Mz/dF/wBGKhcHERZytyDZ1kgciTpkvr4MryrMGAKTT5ZKrCBQ==" length="1911014"/>
     <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.24.0.2-von-1.21.3.1.delta" sparkle:deltaFrom="1.21.3.1" type="application/octet-stream" sparkle:edSignature="rYiS60KlUGrCEWYH+QF4qP1MMksIW/WsUxQSuDRN32FIZ9bcDkTgv5V+GaqZdk8IWFayn69XMv81yZqJuv/GAQ==" length="2042690"/>
     <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.24.0.2-von-1.21.2.1.delta" sparkle:deltaFrom="1.21.2.1" type="application/octet-stream" sparkle:edSignature="FdEo5DnEXvsF+/Poz95JCIYnS9xUTyEhWUHVIOr82mxeQ2vYHefb3daXo99u8R/g7BBSAWZzhCHBHTcQ0iMpAA==" length="2048382"/>
-  </sparkle:deltas>
-</item>
-<item>
-  <title>Jarvis 1.24.0 (Testfassung)</title>
-  <pubDate>Sun, 13 Dec 2026 07:56:13 GMT</pubDate>
-  <sparkle:version>1.24.0.1</sparkle:version>
-  <sparkle:shortVersionString>1.24.0</sparkle:shortVersionString>
-  <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-  <sparkle:channel>test</sparkle:channel>
-  <description><![CDATA[<h3>Neu</h3><ul><li><b>Diktieren während einer Meeting-Aufnahme:</b> fn halten oder zweimal tippen funktioniert jetzt auch, während Jarvis ein Meeting aufnimmt, zum Beispiel für eine kurze WhatsApp. Das Diktat nutzt dasselbe Mikrofon wie das Meeting und hat beim Sprachmodell Vorfahrt, das Live-Gespräch holt danach auf.</li><li><b>Dein Diktat bleibt privat:</b> Was du während des Meetings diktierst, erscheint nicht im Live-Gespräch und nicht im Protokoll. Ausnahme: Meetings nur mit Mikrofon (ohne Systemton), dort könnten sonst Kollegen im Raum fehlen.</li><li><b>fn-Taste zuverlässiger:</b> Jarvis liest die Taste jetzt unabhängig davon, wie beschäftigt die App gerade ist. Hat macOS die Taste kurz nicht weitergegeben, gleicht Jarvis den Stand selbst ab, statt danach „versetzt“ zu reagieren. Halten klappt auch, wenn gerade ein Hinweisfenster offen ist.</li><li><b>Mikrofon-Wechsel im Meeting:</b> Wechselt das Mikrofon mitten im Meeting (z. B. AirPods), nimmt Jarvis weiter auf, statt die Spur still abbrechen zu lassen.</li><li><b>Fehler sichtbar:</b> Kann ein Diktat nicht starten, zeigt Jarvis „Mikrofon nicht verfügbar“ statt nur eine Zeile im Menü.</li></ul><h3>Das müsst ihr tun</h3><ul><li>Nichts. Tipp: Wer im Meeting diktiert, schaltet sich im Meeting-Programm (Teams, Zoom) kurz stumm, sonst hören die anderen mit.</li></ul><h3>Bleibt erhalten</h3><ul><li>Alles aus 1.23.0, alle Einstellungen, Freigaben, Protokolle und die Anmeldung. Das Anmeldefenster ist unverändert.</li></ul><h3>Nicht getestet</h3><ul><li>Diktat während eines echten Meetings mit Teams oder Zoom (Klicktest folgt mit der Testfassung).</li></ul>]]></description>
-  <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.24.0.1.zip" type="application/octet-stream" sparkle:edSignature="5HLp8Nyloi+Yuw4PJBlX0W/QODsFJLNyHVWLbcgiVZAEIw64dcHA+AF2lVMOiAQ/E+pDTiB+Z3pg9xDnWe3wBg==" length="11897351"/>
-  <sparkle:deltas>
-    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.24.0.1-von-1.23.0.1.delta" sparkle:deltaFrom="1.23.0.1" type="application/octet-stream" sparkle:edSignature="5dQLPh9bisBrPCgIZ7CaaN19dTuES7RJfiR7o2cdu0PNHNHF3NvwO/YrhOSk7FNKwmbgCgJ/gdZt2J5/UtJZAA==" length="1319266"/>
-    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.24.0.1-von-1.22.0.1.delta" sparkle:deltaFrom="1.22.0.1" type="application/octet-stream" sparkle:edSignature="oltOhguWQjxM57U/ZFRJTdU+QMMEj4NzQFtMu4wimCvXYqcBd/sneT3gLe+JNoS3orVHQan+LJx9IF//CkMVAQ==" length="1481222"/>
-    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.24.0.1-von-1.21.3.1.delta" sparkle:deltaFrom="1.21.3.1" type="application/octet-stream" sparkle:edSignature="uIL+AKiEhhURpr3IJPtXUVzP3HgFoWRIu3Jbun+thTwxDzcjL0C7iEOR0U7CU+t/uaDWYmbC5NyDmziaFflAAw==" length="1682618"/>
-    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.24.0.1-von-1.21.2.1.delta" sparkle:deltaFrom="1.21.2.1" type="application/octet-stream" sparkle:edSignature="Rd0xTxMC9IfiquEGPGt1o4iXeg1MZ1wHupzMiSlLX50X02v3KHlN0cpw1CKaQuuWCmTvYPquZeKWm7x+dlHtBA==" length="1694698"/>
-    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.24.0.1-von-1.21.1.3.delta" sparkle:deltaFrom="1.21.1.3" type="application/octet-stream" sparkle:edSignature="3uKnDEXAnDsDs6m0IZHCdPWTQetmg0RwkwuzOc78lUqUMNniVJJV9ufj6BrrpMe81udl4k+EiC8+vCrSbRs9DA==" length="1721594"/>
   </sparkle:deltas>
 </item>
 </channel>
