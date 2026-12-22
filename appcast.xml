@@ -6,6 +6,23 @@
 <language>de</language>
 <item>
   <title>Jarvis 1.32.0 (Testfassung)</title>
+  <pubDate>Tue, 22 Dec 2026 15:57:41 GMT</pubDate>
+  <sparkle:version>1.32.0.3</sparkle:version>
+  <sparkle:shortVersionString>1.32.0</sparkle:shortVersionString>
+  <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+  <sparkle:channel>test</sparkle:channel>
+  <description><![CDATA[<h3>Diktat</h3><ul><li><b>Was die Anzeige beim Diktieren zeigt, wird auch geschrieben.</b> Bisher zeigte sie eine schnelle Vorschau, und Jarvis schrieb danach einen zweiten, neu berechneten Text. Jetzt gibt es nur noch einen Text. Der fertige Text bleibt kurz stehen, damit du ihn sehen kannst.</li><li>Das zuletzt gesprochene Satzende kann sich noch ändern, solange du sprichst, weil Jarvis dann mehr Zusammenhang hat.</li><li>Leise gesprochene Sätze und Wörter an Sprechpausen gehen seltener verloren. Nur Geräusche oder ein Klick ergeben keinen erfundenen Text mehr.</li><li>Zwei schnelle Diktate nacheinander landen in der richtigen Reihenfolge, und deine Zwischenablage bleibt erhalten.</li><li>Wechselt während des Diktats das Mikrofon, zum Beispiel durch AirPods, nimmt Jarvis weiter auf.</li></ul>]]></description>
+  <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.32.0.3.zip" type="application/octet-stream" sparkle:edSignature="ntRBgKrMLg/3sNlUThXoWcgTGJWUS0diNgDp+JHpP+0AkuYsm1GnN4YNOPAfAKz9JkOQPZhThQAy0+hqH6sEDg==" length="12656273"/>
+  <sparkle:deltas>
+    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.32.0.3-von-1.32.0.2.delta" sparkle:deltaFrom="1.32.0.2" type="application/octet-stream" sparkle:edSignature="Q3iyfQLEWm7WA8ryT8wXrhoYJu4qugIKCX1sLKtCWa/2GOkb1LzxfHAie6/JHEUPsVuX8C3ZMPAK0HMps9rIDA==" length="801322"/>
+    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.32.0.3-von-1.32.0.1.delta" sparkle:deltaFrom="1.32.0.1" type="application/octet-stream" sparkle:edSignature="0SKiAhNFCs/goSF/CUpBvR2SqybazDxvpXZ9d4S+aXCUM5fs3tqwXPZ2urvXvRZ6yV6IubpdqZOo5H0WxKM8DQ==" length="826074"/>
+    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.32.0.3-von-1.31.0.2.delta" sparkle:deltaFrom="1.31.0.2" type="application/octet-stream" sparkle:edSignature="KNOcGUwE0zQoz58Q/dAS2hyFjDdb8jd5dATISRZa5u2yFzHcYvKDvRycU/jdbOpB0ef2m+izJYrd/D8wrYpfCA==" length="1568910"/>
+    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.32.0.3-von-1.31.0.1.delta" sparkle:deltaFrom="1.31.0.1" type="application/octet-stream" sparkle:edSignature="nl6NXop/RjV6JrNo+6vN83fv3Gm53Tt/+tNgntSSgvxvXWnihQjvGQYainoxTScvrt6PZm8+/AywV79E3FVcDA==" length="1570626"/>
+    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.32.0.3-von-1.30.1.1.delta" sparkle:deltaFrom="1.30.1.1" type="application/octet-stream" sparkle:edSignature="+Y7POrBh6torV7bTacLvUePRVPteW94GasR9ASqQ0gljHpRIweimUrlVkHLcgGTKN2c+4bkXvY7Ya52kmHemBQ==" length="1669290"/>
+  </sparkle:deltas>
+</item>
+<item>
+  <title>Jarvis 1.32.0 (Testfassung)</title>
   <pubDate>Tue, 22 Dec 2026 15:02:49 GMT</pubDate>
   <sparkle:version>1.32.0.2</sparkle:version>
   <sparkle:shortVersionString>1.32.0</sparkle:shortVersionString>
@@ -238,23 +255,6 @@
     <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.24.0.6-von-1.24.0.5.delta" sparkle:deltaFrom="1.24.0.5" type="application/octet-stream" sparkle:edSignature="kXOvyQDAc+sRfUzBgmz6IRIANQtOnP6ExYu1PitUT3vUP+uqfi7hbEa/V+NjG6FyP8VUvlH/IRMNL74PdJCkDA==" length="1296682"/>
     <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.24.0.6-von-1.25.0.1.delta" sparkle:deltaFrom="1.25.0.1" type="application/octet-stream" sparkle:edSignature="6DHJZaVJYXy0uQQG+bQZwZt5dZ7fK9/Qc2OPdV9hM2mWszuR+BcTfGrNOxBISA1A5/+8C0pLgH30RiN0+I94Cg==" length="1364006"/>
     <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.24.0.6-von-1.24.0.4.delta" sparkle:deltaFrom="1.24.0.4" type="application/octet-stream" sparkle:edSignature="6zsyts5/J9eONuxw78iFVjihl3fLFIqm8VtoCKHvhiL30V1mtfmsEWNJB1S8NVF+/gu0qnXfgdtly5WQvrW0AA==" length="1009026"/>
-  </sparkle:deltas>
-</item>
-<item>
-  <title>Jarvis 1.25.0 (Testfassung)</title>
-  <pubDate>Mon, 14 Dec 2026 12:21:34 GMT</pubDate>
-  <sparkle:version>1.25.0.3</sparkle:version>
-  <sparkle:shortVersionString>1.25.0</sparkle:shortVersionString>
-  <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-  <sparkle:channel>test</sparkle:channel>
-  <description><![CDATA[<h3>Neu</h3><ul><li><b>Meeting-Links auf agentur-akkus.com:</b> „Link kopieren“ und „Beitreten“ führen in den Meetingraum auf agentur-akkus.com/meeting/raum/, nicht mehr auf die Testseite.</li><li><b>Abkürzungen unter dem Drehring in zwei Reihen à 3:</b> „3 Std.“ steht nicht mehr allein in einer zweiten Zeile.</li></ul>]]></description>
-  <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.25.0.3.zip" type="application/octet-stream" sparkle:edSignature="h4ZfZcyYNRJR7nuOsA8YNvhzQLgpWAt7iwJ6v619Dk+SWPt5nH5OMCTm05yYdWJBpFLcynRios5zVOpvFO6DAw==" length="12205472"/>
-  <sparkle:deltas>
-    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.25.0.3-von-1.25.0.2.delta" sparkle:deltaFrom="1.25.0.2" type="application/octet-stream" sparkle:edSignature="CWKGxOlgBwGWfQWhF+DypJciPg+tqoc41GUlWkQjy66WWRc9+J1AhvRlIEoufJ61D6nr6QPLispOW5bhHUUdCA==" length="523350"/>
-    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.25.0.3-von-1.24.0.5.delta" sparkle:deltaFrom="1.24.0.5" type="application/octet-stream" sparkle:edSignature="dKgOPZm/mgU8CriNVl7+kmueFJlY0eRxxsTmwXuogiM3+ms9/U0ii1GA1MTP4bgZI0zEnJm51qTRzDg+zo6ABQ==" length="1001302"/>
-    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.25.0.3-von-1.25.0.1.delta" sparkle:deltaFrom="1.25.0.1" type="application/octet-stream" sparkle:edSignature="k5kP9dV9P8B8wi1zkqH04sYbgZ6kZ4icIAiPCPhrOiNHXWRusCdlWpXrUjwL6Jxn84xpzUH0HNZz1ITj2ozXBA==" length="883814"/>
-    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.25.0.3-von-1.24.0.4.delta" sparkle:deltaFrom="1.24.0.4" type="application/octet-stream" sparkle:edSignature="5NNNdmXAtvUYL6bgU4ihTfH3sOMxj8ohddACx2Xd3D19zVmV7I8XyHCPDGuSNAes+BiRvzchzWYJi0Ahra8BBw==" length="1496802"/>
-    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.25.0.3-von-1.24.0.3.delta" sparkle:deltaFrom="1.24.0.3" type="application/octet-stream" sparkle:edSignature="Q9Vo+52xI9pTBR2Chm3aC8CNjSwrT/6vOLPxue1BC+jRcUJEp3aRsbeoBjitoifSr3bv70oL95fEdYTSHRyBAg==" length="1182670"/>
   </sparkle:deltas>
 </item>
 </channel>
