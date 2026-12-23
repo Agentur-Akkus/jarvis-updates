@@ -6,6 +6,23 @@
 <language>de</language>
 <item>
   <title>Jarvis 1.32.0 (Testfassung)</title>
+  <pubDate>Wed, 23 Dec 2026 06:26:34 GMT</pubDate>
+  <sparkle:version>1.32.0.9</sparkle:version>
+  <sparkle:shortVersionString>1.32.0</sparkle:shortVersionString>
+  <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+  <sparkle:channel>test</sparkle:channel>
+  <description><![CDATA[<h3>Bedienung verbessert</h3><ul><li>Gastfamilie: Die Team-Notiz verliert beim schnellen Weitertippen und Wegklicken keinen Text mehr, auch nicht beim Beenden von Jarvis. Klappt das Speichern nicht, versucht Jarvis es noch einmal.</li><li>Gastfamilie: Ob die Team-Notiz gespeichert ist, steht jetzt unter dem Feld.</li><li>„Stand für die Agentur“: Angefangenes bleibt beim Auf- und Zuklappen stehen und ist als „Noch nicht gespeichert“ markiert.</li><li>Agenturen und Schaufenster: Wählst du während des Speicherns einen anderen Eintrag, bleibt dieser offen. Änderungen anderer Personen werden nicht mehr überschrieben.</li><li>Postfach: Beim Öffnen einer Mail oder bei einer neuen Mail wird die Liste links nicht mehr ganz neu aufgebaut, das geht spürbar schneller.</li><li>Heute: „Mails für dich“ öffnet deinen Eingang, „Bewerbung prüfen“ zeigt nur Bewerbungen in Prüfung, und ein Vertrag unter „Warten auf Unterschrift“ öffnet direkt seine Details.</li><li>Personen: Die Auswahl „Bewerber“ führt immer zu den Bewerbern, auch wenn zuletzt die Gastfamilien offen waren.</li><li>Partner: Ein angefangener neuer Zugang bleibt stehen, wenn du kurz eine Agentur ansiehst, und lässt sich abbrechen.</li><li>Akten: Kürzere Spalten werden nicht mehr auseinandergezogen.</li></ul>]]></description>
+  <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.32.0.9.zip" type="application/octet-stream" sparkle:edSignature="0w3o2xIuUq2ECdEBrw5GJImC7WYp+JozXy/7Ur7UhJByS6enV5i6VocAAAZdV0RpPnGXMiNl5Dd5NC5GPsmWDQ==" length="12772805"/>
+  <sparkle:deltas>
+    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.32.0.9-von-1.32.0.8.delta" sparkle:deltaFrom="1.32.0.8" type="application/octet-stream" sparkle:edSignature="dutIzTv3WHNRrwtzb4PYGh4VjG9afz/hLtrkpF+fLg+v0/CP1Y7DStHQtqx7ywveNjW4QQXQ9GRqnTF4egpiBw==" length="1028610"/>
+    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.32.0.9-von-1.32.0.7.delta" sparkle:deltaFrom="1.32.0.7" type="application/octet-stream" sparkle:edSignature="hbmPnL9Kdf89OUsYnZrXG6ZpGmkXw7GoAl3lHkPDbyeLUq27OKJE0bL97KswFoJ2+jr5jUoMZOLNuoaZbshlCA==" length="1045750"/>
+    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.32.0.9-von-1.32.0.6.delta" sparkle:deltaFrom="1.32.0.6" type="application/octet-stream" sparkle:edSignature="L/dqf5Uv7pnVgtV68HtOvCpFJX3JomoacfyxOqKLWq8xRYiFX+FBa/TFc9QFkZER/aYDrz0dWc9J2AvxXYH8Ag==" length="1046354"/>
+    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.32.0.9-von-1.32.0.5.delta" sparkle:deltaFrom="1.32.0.5" type="application/octet-stream" sparkle:edSignature="VmdSPmDNQDnYWF3h7IsPft/do74i5ptDfPl9fkDzp0a9FEJQq2aDDqK9+A/Csc7DF5mwjgyYry4GBIyT79YYCA==" length="1265810"/>
+    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.32.0.9-von-1.32.0.4.delta" sparkle:deltaFrom="1.32.0.4" type="application/octet-stream" sparkle:edSignature="uypiWN4AwJu5yB41eRWqInsDHYWZW4xQS8zc9WSIJP4vE1b2oqqcmZyEOYkQNofy1h42Ezm020JUtlunr2h8Cw==" length="1343426"/>
+  </sparkle:deltas>
+</item>
+<item>
+  <title>Jarvis 1.32.0 (Testfassung)</title>
   <pubDate>Wed, 23 Dec 2026 02:40:37 GMT</pubDate>
   <sparkle:version>1.32.0.8</sparkle:version>
   <sparkle:shortVersionString>1.32.0</sparkle:shortVersionString>
@@ -223,23 +240,6 @@
     <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.29.0.1-von-1.26.0.1.delta" sparkle:deltaFrom="1.26.0.1" type="application/octet-stream" sparkle:edSignature="2McAAAxejOZcs/nDJPZY2WeRYUoSwgbkvyll50AJyeo9FrEKvWIB42krnQYbwLORkk4++OGbNQ4DoI+wo0k+BQ==" length="1175138"/>
     <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.29.0.1-von-1.25.1.1.delta" sparkle:deltaFrom="1.25.1.1" type="application/octet-stream" sparkle:edSignature="8rZlfcH84/twwnxSlZoVSCvhE7L2sFRhv1HJ7DgyHu5O7inPPtQI+0aLFGQRu+UMXoP/f9oYryApytWz+BV4DA==" length="1597342"/>
     <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.29.0.1-von-1.25.0.5.delta" sparkle:deltaFrom="1.25.0.5" type="application/octet-stream" sparkle:edSignature="S4mYlOa4YaOc7TJ+mtDpObgyk7VTaZnZYbVMNXzTiJsPfF11UBjnxEcYI6MvdOw1X/ulBxgDwzfyhcFQ3lPaDw==" length="1592322"/>
-  </sparkle:deltas>
-</item>
-<item>
-  <title>Jarvis 1.28.0 (Testfassung)</title>
-  <pubDate>Fri, 18 Dec 2026 16:33:10 GMT</pubDate>
-  <sparkle:version>1.28.0.1</sparkle:version>
-  <sparkle:shortVersionString>1.28.0</sparkle:shortVersionString>
-  <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-  <sparkle:channel>test</sparkle:channel>
-  <description><![CDATA[<h3>Neu</h3><ul><li><b>Personen: Auswahl in der Überschrift.</b> Ein Klick auf „Bewerber ⌄“ klappt die Liste auf: Bewerber, Familien, Arbeitgeber, Partner, Versicherungen, Verträge. Die Reiterzeile darüber entfällt, der Bewerber-Eingang steht nicht mehr im Menü.</li><li><b>Neuer Bereich „Versicherungen“:</b> Jede Versicherung hat eine Akte mit Provision je vermittelter Person, mehreren Ansprechpartnern (E-Mail schreiben, anrufen), Notizen im Verlauf und der Liste der vermittelten Personen mit offener und erhaltener Provision. Die Suche im Menü findet sie auch.</li><li><b>Angebot und Rechnung:</b> In der Fußzeile stehen Straße und Ort in zwei Zeilen, die Webseite ist agentur-akkus.com.</li></ul><h3>Behoben</h3><ul><li><b>Versicherung je Person und Provisionen:</b> „Nicht gespeichert“ erscheint nicht mehr, wenn in Wahrheit gespeichert wurde.</li></ul><h3>Bleibt erhalten</h3><ul><li>Alles aus 1.27.0. Das Anmeldefenster ist unverändert.</li></ul>]]></description>
-  <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.28.0.1.zip" type="application/octet-stream" sparkle:edSignature="5oCwBQr8LBPp4voHcDx6BWv4S1By3m4qOUyDDhgNiN9eduKtzowNPuw5wFzV54jCrMSiSx9CR8Ldk8ZSGOzMBg==" length="12524586"/>
-  <sparkle:deltas>
-    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.28.0.1-von-1.27.0.1.delta" sparkle:deltaFrom="1.27.0.1" type="application/octet-stream" sparkle:edSignature="rW2duCjCk2GFG/t5Citowr0SNjfrL7NH4p2dr7w+Odx6hmkSK4pIZ1wcvjUBXd573S2I4JLuOjNXZwaVio2oCQ==" length="896350"/>
-    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.28.0.1-von-1.26.0.1.delta" sparkle:deltaFrom="1.26.0.1" type="application/octet-stream" sparkle:edSignature="8Q8dD1q+dTV2Upj28l9guGf9P9hOxULSsF4UZgiuIYxUzEkfWO1iXc2RU9lv94oTgbDZeA5pviaMami6iIg8Aw==" length="1331846"/>
-    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.28.0.1-von-1.25.1.1.delta" sparkle:deltaFrom="1.25.1.1" type="application/octet-stream" sparkle:edSignature="Vu5Wfv+4W0kzRhGtv34Dw5buC3sNEyAI54Xj+ERbESRGQSQo8toDsEZVvJ52/AU627SlQ3GlmkOOHIOqsFL5Bg==" length="1407558"/>
-    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.28.0.1-von-1.25.0.5.delta" sparkle:deltaFrom="1.25.0.5" type="application/octet-stream" sparkle:edSignature="e1a0QRUhYOCHms+eJBJLG/a6T2ZqSVP+cvDOtm1B50ITfvz7/XvmZNr6cgq3Y7kY8mxF40VuudnLrPgqZPJBDw==" length="1420054"/>
-    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.28.0.1-von-1.25.0.4.delta" sparkle:deltaFrom="1.25.0.4" type="application/octet-stream" sparkle:edSignature="yZh1s6JDQvZSDrfa+R5cb2tXXmLgH451s6HfCFCb9mTicrBOCXwkDeW+iEfM6BCEzMmKxLHpjoVKW0vz0MtnCg==" length="1595646"/>
   </sparkle:deltas>
 </item>
 <item>
