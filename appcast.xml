@@ -6,6 +6,23 @@
 <language>de</language>
 <item>
   <title>Jarvis 1.32.0 (Testfassung)</title>
+  <pubDate>Thu, 24 Dec 2026 10:21:05 GMT</pubDate>
+  <sparkle:version>1.32.0.14</sparkle:version>
+  <sparkle:shortVersionString>1.32.0</sparkle:shortVersionString>
+  <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+  <sparkle:channel>test</sparkle:channel>
+  <description><![CDATA[<h3>Behoben</h3><ul><li><b>Geld › Auswertung lässt sich wieder scrollen.</b> Die Seite sprang zurück, sobald der Zeiger über den Zahlen stand. Dasselbe ist behoben im Monats- und Jahresbericht, bei Angebot, Rechnung, Beleg und Präsentation, im Tageskalender auf „Heute“ und über kleinen Textfeldern.</li><li><b>Die Stelle bleibt stehen, wenn sich im Hintergrund Zahlen ändern</b>, auch im Bericht, bei Belegen, in einem offenen Angebot, einer Rechnung oder einer Bewerberakte. Kommt in einer Aufgabe ein neuer Kommentar, springt die Ansicht nur mit, wenn du schon unten stehst.</li></ul>]]></description>
+  <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.32.0.14.zip" type="application/octet-stream" sparkle:edSignature="+b5HQ4npvpx+TFxq+D85KY0OPzWKypp0aPwuVb9GyAmyPZhim6bEAwnLiHDJ2nkbKsvCyMCHitlBM6FuZ9sxBA==" length="12925194"/>
+  <sparkle:deltas>
+    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.32.0.14-von-1.32.0.13.delta" sparkle:deltaFrom="1.32.0.13" type="application/octet-stream" sparkle:edSignature="mXuf2/Dq782a4md39Wso6pOpBQy3SCSgb7dyGMwIQUfvJwfKAzqC1poYlW4XAwkxmHPD1/81nIjUkyIIewKpBw==" length="883954"/>
+    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.32.0.14-von-1.32.0.12.delta" sparkle:deltaFrom="1.32.0.12" type="application/octet-stream" sparkle:edSignature="c1T++Nq7drLk4c0+P2MaX61ncux9QJQXXXTqrFGC0Ljj7LeGy75+ehbcV5KUeOZx0hFkhN4LF+xsqOGClZWHDg==" length="1108646"/>
+    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.32.0.14-von-1.32.0.11.delta" sparkle:deltaFrom="1.32.0.11" type="application/octet-stream" sparkle:edSignature="sXuwJhF4g/ZlYFCpCZ8QamLke3UGKQb/POk1fjCgLWye7KJ7KYpoi7UWcKFeVcX8nZDNiMclLyBhnenBVbC0BQ==" length="1181950"/>
+    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.32.0.14-von-1.32.0.10.delta" sparkle:deltaFrom="1.32.0.10" type="application/octet-stream" sparkle:edSignature="KJjn8HRmPyLNAIsfIcGbCoIxfk95G4fsSS3CvOIRuOHrd4WDl8O2DdOKj3tbQWm+zqLnzdNHo6Bb7GDHbwOGCQ==" length="1639234"/>
+    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.32.0.14-von-1.32.0.9.delta" sparkle:deltaFrom="1.32.0.9" type="application/octet-stream" sparkle:edSignature="QZUcwWJK/IN09GLZ0dV4GXJz3/zYMl0jpdM9PuXkUzo8Uwl4nIMDCfsv4bAknS5yA5IGwuggkG9Gkvsg6FhTDA==" length="1700002"/>
+  </sparkle:deltas>
+</item>
+<item>
+  <title>Jarvis 1.32.0 (Testfassung)</title>
   <pubDate>Thu, 24 Dec 2026 04:16:50 GMT</pubDate>
   <sparkle:version>1.32.0.13</sparkle:version>
   <sparkle:shortVersionString>1.32.0</sparkle:shortVersionString>
@@ -223,23 +240,6 @@
     <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.32.0.1-von-1.30.1.1.delta" sparkle:deltaFrom="1.30.1.1" type="application/octet-stream" sparkle:edSignature="C70oeuqj738aexpl9eqSEed4DR7Cs3N685d0SKS5J/l8hYAT57vMntrB6McowPz3DCTpNL9/bIuZdTB14FdoBg==" length="1625938"/>
     <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.32.0.1-von-1.30.0.1.delta" sparkle:deltaFrom="1.30.0.1" type="application/octet-stream" sparkle:edSignature="LIvVO2/tgZqi5Kx/RxH5uwlY75iUnYR5jueaAir8ps/a4ZeMU9wP5mTyEOqZR/540+ee3w/1pWCzteUMEnxxCw==" length="1624706"/>
     <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.32.0.1-von-1.29.0.1.delta" sparkle:deltaFrom="1.29.0.1" type="application/octet-stream" sparkle:edSignature="vO6Hi33VYZqrWKWuUymNek+dHymbNd5PPtDxYcQcV4dxYdBoYupnD/wkFT5U2nam2fJP3PA3hM6olPnUw5RyAA==" length="1637406"/>
-  </sparkle:deltas>
-</item>
-<item>
-  <title>Jarvis 1.31.0 (Testfassung)</title>
-  <pubDate>Mon, 21 Dec 2026 14:43:40 GMT</pubDate>
-  <sparkle:version>1.31.0.2</sparkle:version>
-  <sparkle:shortVersionString>1.31.0</sparkle:shortVersionString>
-  <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-  <sparkle:channel>test</sparkle:channel>
-  <description><![CDATA[<h3>Behoben</h3><ul><li>In schmalen Fenstern rutscht unter dem Tacho das „€“ nicht mehr allein in die nächste Zeile.</li></ul>]]></description>
-  <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.31.0.2.zip" type="application/octet-stream" sparkle:edSignature="R6FUlUhIeFxERLONSn+F8dAipcflXSj30/K2KN3dY+saiWhRlfjdQ9aKEsIYgV2xZdNdpHGCMYH9BXObgUmMBA==" length="12524321"/>
-  <sparkle:deltas>
-    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.31.0.2-von-1.31.0.1.delta" sparkle:deltaFrom="1.31.0.1" type="application/octet-stream" sparkle:edSignature="Z/XHLUdA0e9ixRSKT35j19getV/M1XNVho43dnwo60ecq7bKCpoq+NApX8P+gmdl6/Xd+vKnygmnSojowzAiDg==" length="365850"/>
-    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.31.0.2-von-1.30.1.1.delta" sparkle:deltaFrom="1.30.1.1" type="application/octet-stream" sparkle:edSignature="Sg/rgYoeOQUa+Hsr7xia2CncEVYnDZQanblGaBQwIRODZjpO7/WVlbqttE2VlnvkTJbFla+s27C8OX+mkSP9CQ==" length="906218"/>
-    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.31.0.2-von-1.30.0.1.delta" sparkle:deltaFrom="1.30.0.1" type="application/octet-stream" sparkle:edSignature="iqs6VlEg5+lbQMyOBc4dFadlbKCk668ivOUadhveR+cqHrlcOfAyF5Lb85B8H1nH2tvJnHYT65O0AwbGxA24Cw==" length="904062"/>
-    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.31.0.2-von-1.29.0.1.delta" sparkle:deltaFrom="1.29.0.1" type="application/octet-stream" sparkle:edSignature="Np7t+it29JRkeGqgV9cxaYNrgNPHwW38PM7SQaLYTbszezy6W0ahLa+gSw8z8lNcsqb+wkOogQ6YHvT/WH12AQ==" length="913038"/>
-    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.31.0.2-von-1.28.0.1.delta" sparkle:deltaFrom="1.28.0.1" type="application/octet-stream" sparkle:edSignature="sVvlvP7IEHNm3cbbs9C/DzM39yJ9liMWaVks6SuafOdfvyiU7+1x74QS9ay8bMQTAOCpOr8KHDFEouembiYoCg==" length="1250746"/>
   </sparkle:deltas>
 </item>
 <item>
