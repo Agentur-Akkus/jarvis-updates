@@ -6,6 +6,23 @@
 <language>de</language>
 <item>
   <title>Jarvis 1.32.0 (Testfassung)</title>
+  <pubDate>Thu, 24 Dec 2026 15:17:54 GMT</pubDate>
+  <sparkle:version>1.32.0.16</sparkle:version>
+  <sparkle:shortVersionString>1.32.0</sparkle:shortVersionString>
+  <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+  <sparkle:channel>test</sparkle:channel>
+  <description><![CDATA[<h3>Behoben</h3><ul><li><b>Getipptes geht nicht mehr verloren:</b> Hast du in einem Fenster etwas eingetragen und klickst auf „Abbrechen“, fragt Jarvis erst nach. Beim Schreiben im Chat bleibt stehen, was du nach dem Senden schon weitergetippt hast.</li><li><b>„Noch einmal“ gibt es jetzt an vielen weiteren Stellen</b>, an denen etwas nicht geladen werden konnte, zum Beispiel bei Akten, Verträgen, Kalender, Postfach und Chats.</li><li><b>Terminanfragen:</b> Beim Vorschlagen stehen nur noch Zeiten zur Wahl, zu denen wirklich jemand von euch frei ist.</li></ul><h3>Neu</h3><ul><li><b>Ein KI-Schlüssel für alles.</b> Unter Einstellungen › KI-Zugang gibt es statt fünf Tokens nur noch einen Schlüssel für deine KI. Was sie lesen und bearbeiten darf, stellst du mit Häkchen ein, und das wirkt sofort. Dazu siehst du die letzten Zugriffe. Die Tokens für n8n stehen darunter.</li><li><b>Mail-Vorschläge mit deinem eigenen Text:</b> Was du an einem Vorschlag änderst, bleibt stehen, auch wenn du die Mail wechselst oder das Senden nicht klappt. Hat inzwischen jemand anderes den Entwurf geändert, wird nichts gesendet, und Jarvis sagt es dir.</li><li><b>Eigene Meetings laufen direkt in Jarvis.</b> „Beitreten“ öffnet unseren Meetingraum im Jarvis-Fenster statt im Browser. Wechselst du in einen anderen Bereich oder schließt das Fenster, schwebt das Meeting als kleines Bild weiter, mit Mikrofon, Kamera, Vergrößern und Auflegen. Ein Klick auf das Bild macht es wieder groß.</li><li><b>Protokoll mit dem Titel des Meetings.</b> Beim Beitreten fragt Jarvis, ob es mitschreiben soll. Das Protokoll endet mit dem Meeting.</li><li><b>„Im Browser“</b> oben rechts öffnet denselben Raum wie bisher im Browser. Links zu Zoom, Teams und anderen öffnen weiter dort.</li><li><b>Tastenkürzel:</b> ⌘ 1 bis 6 für die Bereiche, ⌘ F für die Suche, ⌘ , für die Einstellungen, „Zurück“ im Menü „Gehe zu“. Esc führt aus einer offenen Rechnung, einem Angebot oder einer Kundenakte zurück.</li></ul><h3>Bedienung verbessert</h3><ul><li>Listen mit vielen Zeitangaben (Aufgaben, Chats, Mail) hängen beim Zeichnen nicht mehr.</li><li>Kalender: Sind an einem Tag mehr als vier ganztägige Einträge, steht dort „+n weitere“ statt dass sie fehlen. Die Pfeile bleiben beim Blättern an derselben Stelle.</li><li>Geld: Beim Wechsel zwischen den Reitern stehen Liste, Filter und Stelle sofort wieder da.</li><li>Die Auswertung zeigt beim Wechsel des Monats oder der Firma, dass noch geladen wird, statt alte Zahlen als neue auszugeben.</li><li>Die Suche in Angeboten und Bedarf zeigt auch Treffer aus anderen Filtern.</li><li>Postfach und Bewerber merken sich, wo du warst. Entwürfe im Chat gehen beim Wechseln nicht verloren.</li></ul><h3>Gut zu wissen</h3><ul><li>Beim ersten Meeting fragt macOS einmal, ob Jarvis die Kamera benutzen darf.</li></ul><h3>Behoben</h3><ul><li>Ein doppelter Klick auf „Beitreten“ öffnet den Raum nur noch einmal.</li></ul>]]></description>
+  <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.32.0.16.zip" type="application/octet-stream" sparkle:edSignature="1q7U3dsGGAUC/t0zoOwyg6C/yiVBjTXaHMre0SlF2vyJ7PSlEWLPwHxD8ewaJ1JG3vf6TShTj3I7+GDwRBUMDg==" length="13681395"/>
+  <sparkle:deltas>
+    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.32.0.16-von-1.32.0.15.delta" sparkle:deltaFrom="1.32.0.15" type="application/octet-stream" sparkle:edSignature="wapRZLbKiGljK/8L5PbPqJ8ySK7eC0SoDpKHU5WocYiZHvP/EUQfHHmxzVsMkYbpPQ/i/gJbNcBknH0hUKZVAQ==" length="1322670"/>
+    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.32.0.16-von-1.32.0.14.delta" sparkle:deltaFrom="1.32.0.14" type="application/octet-stream" sparkle:edSignature="6Vtfrw/xajCMmIJz9iUhX4STxb8B3mfP3Ao1Oxw1ccYrHnnMd3h405DBWj7AnH/cumHeyt4ZbRfKaaJrqKrMBA==" length="2238530"/>
+    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.32.0.16-von-1.32.0.13.delta" sparkle:deltaFrom="1.32.0.13" type="application/octet-stream" sparkle:edSignature="2vE1EEwWxjHXIG5+5Tp4II1qD/fX5rFHnWB66rNGPtuWM7hU5JbXqloT9IRWbkQycTh/fqfcj+C0VARthLR2Cw==" length="2274010"/>
+    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.32.0.16-von-1.32.0.12.delta" sparkle:deltaFrom="1.32.0.12" type="application/octet-stream" sparkle:edSignature="8SwHJvp2jImq+zoZJhoKzHQq6FQ+2tGXMCNrPQcfEZ86wjYmvF8XVMVoyOw7rqT26kBsBHvhSltU6y3djjCRDg==" length="2388298"/>
+    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.32.0.16-von-1.32.0.11.delta" sparkle:deltaFrom="1.32.0.11" type="application/octet-stream" sparkle:edSignature="XkYJ9KnasY+zWQ/kDWDLx2LQVd7b7n4Do8Y8txdbMzeLbPq0vakKG5oJFDCl/OFMDgIacV8Txf0OUhiiWVGsBw==" length="2400426"/>
+  </sparkle:deltas>
+</item>
+<item>
+  <title>Jarvis 1.32.0 (Testfassung)</title>
   <pubDate>Thu, 24 Dec 2026 12:32:13 GMT</pubDate>
   <sparkle:version>1.32.0.15</sparkle:version>
   <sparkle:shortVersionString>1.32.0</sparkle:shortVersionString>
@@ -223,23 +240,6 @@
     <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.32.0.3-von-1.31.0.2.delta" sparkle:deltaFrom="1.31.0.2" type="application/octet-stream" sparkle:edSignature="KNOcGUwE0zQoz58Q/dAS2hyFjDdb8jd5dATISRZa5u2yFzHcYvKDvRycU/jdbOpB0ef2m+izJYrd/D8wrYpfCA==" length="1568910"/>
     <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.32.0.3-von-1.31.0.1.delta" sparkle:deltaFrom="1.31.0.1" type="application/octet-stream" sparkle:edSignature="nl6NXop/RjV6JrNo+6vN83fv3Gm53Tt/+tNgntSSgvxvXWnihQjvGQYainoxTScvrt6PZm8+/AywV79E3FVcDA==" length="1570626"/>
     <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.32.0.3-von-1.30.1.1.delta" sparkle:deltaFrom="1.30.1.1" type="application/octet-stream" sparkle:edSignature="+Y7POrBh6torV7bTacLvUePRVPteW94GasR9ASqQ0gljHpRIweimUrlVkHLcgGTKN2c+4bkXvY7Ya52kmHemBQ==" length="1669290"/>
-  </sparkle:deltas>
-</item>
-<item>
-  <title>Jarvis 1.32.0 (Testfassung)</title>
-  <pubDate>Tue, 22 Dec 2026 15:02:49 GMT</pubDate>
-  <sparkle:version>1.32.0.2</sparkle:version>
-  <sparkle:shortVersionString>1.32.0</sparkle:shortVersionString>
-  <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-  <sparkle:channel>test</sparkle:channel>
-  <description><![CDATA[<h3>Neu</h3><ul><li><b>Die Suche links findet auch Bereiche und Einstellungen</b>, zum Beispiel „Mahnung“, „Schriftgröße“ oder „IBAN“. Ein Land führt zu den passenden Bewerbern, eine Angebotsnummer zu den Angeboten.</li><li><b>Menü „Hilfe“</b> in der Menüleiste mit „Wissen &amp; Unterlagen“ und dem Meeting-Handbuch.</li></ul>]]></description>
-  <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.32.0.2.zip" type="application/octet-stream" sparkle:edSignature="I/Pr8wvKsIMFbZok2fZJBKF2E0h4mnnEzlm1OxpXxqQV+vschpOZnK8h1GStFs+fEWxkH02MtZZ1NOWBNmPIAw==" length="12643017"/>
-  <sparkle:deltas>
-    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.32.0.2-von-1.32.0.1.delta" sparkle:deltaFrom="1.32.0.1" type="application/octet-stream" sparkle:edSignature="6IQjQcgfusQp1ZyJBTSJPlpiPuqoITul90hsFrmmlZXgpCkuTTNpZWCPl7szKLtKHvTAt1pgM+/71Z0lqE+OAQ==" length="701226"/>
-    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.32.0.2-von-1.31.0.2.delta" sparkle:deltaFrom="1.31.0.2" type="application/octet-stream" sparkle:edSignature="LzYfTyTerNjU1y9yEELYnICrWFzpmy0CKxnTt+rVgLNhpnAuxV3c4t6Vno8irjLNd+vRAz4LqPHaGGvqECbsCQ==" length="1542758"/>
-    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.32.0.2-von-1.31.0.1.delta" sparkle:deltaFrom="1.31.0.1" type="application/octet-stream" sparkle:edSignature="/Vfh56hl02TfwuVAUmumawjcnTbAIEHHAST1cbgbPU9h28bzxkryEvAmbtYlCUfmCC2cYM0OakU5ChvtdMDYCw==" length="1543298"/>
-    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.32.0.2-von-1.30.1.1.delta" sparkle:deltaFrom="1.30.1.1" type="application/octet-stream" sparkle:edSignature="teYS/o8swk9NLhe2Cuq3o3xnFLpp0OptuNVr47SjmKTLSWuIe4PcQPqU96mWoTknCk6/qEC73PARgxFr7tZeCA==" length="1631322"/>
-    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.32.0.2-von-1.30.0.1.delta" sparkle:deltaFrom="1.30.0.1" type="application/octet-stream" sparkle:edSignature="GuWdQyxrMubrVhE5sK3GO/YsFkRkeJn+2HHOZ7eYLqK3rKeqP4wv4iOr89IxVXNq3bfJ0sUKavHHASvG1ol+Bg==" length="1634926"/>
   </sparkle:deltas>
 </item>
 <item>
