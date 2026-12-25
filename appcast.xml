@@ -5,6 +5,23 @@
 <description>Updates für Jarvis (Agentur Akkus)</description>
 <language>de</language>
 <item>
+  <title>Jarvis 1.34.0 (Testfassung)</title>
+  <pubDate>Fri, 25 Dec 2026 18:53:01 GMT</pubDate>
+  <sparkle:version>1.34.0.1</sparkle:version>
+  <sparkle:shortVersionString>1.34.0</sparkle:shortVersionString>
+  <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+  <sparkle:channel>test</sparkle:channel>
+  <description><![CDATA[<h3>Neu</h3><ul><li><b>Postfach: Entwürfe aus info@ stehen jetzt auch in Jarvis</b>, als eigene Gruppe unter „Meine Entwürfe“. Du liest den ganzen Entwurf mit Empfängern und Anhängen und schickst ihn mit „Senden“ genau so ab, wie er im Postfach liegt. 10 Sekunden lang holt „Rückgängig“ ihn zurück. Ändern geht nur im Mail-Programm, die neue Fassung erscheint von selbst.</li><li><b>Akte löschen:</b> Das Fenster sagt vorher, was mit dem Namen im Personalbedarf und in Rechnungen passiert, und warnt, wenn noch eine Rechnung oder Provision offen ist.</li></ul><h3>Behoben</h3><ul><li><b>Anmelde-Code:</b> Wechselt beim Anmelden kurz die Internet-Verbindung, versucht Jarvis es von selbst noch einmal. Klappt es nicht, steht der genaue Grund da.</li><li><b>Antworten ohne Namen</b> beginnen mit „Hallo,“ statt „Hallo ,“.</li><li><b>Postleitzahl bei deutschen Kunden:</b> Im Kundenfeld nimmt Jarvis nur noch fünf Ziffern an.</li><li><b>Ausgaben:</b> Bei einem Beleg steht „1 Beleg“. Bei „Wissen &amp; Unterlagen“ steht jetzt, dass dort dieselbe Anmeldung gilt wie in Jarvis.</li></ul>]]></description>
+  <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.34.0.1.zip" type="application/octet-stream" sparkle:edSignature="8eAWDLLGAsHBVzp9Jna8TMqgMYHHfrfWc7L4MAf6tUZPyXgqcQbeqt+4dUxetaiAZDiRQ+j1IScvTT6/Ti9IDg==" length="13719146"/>
+  <sparkle:deltas>
+    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.34.0.1-von-1.33.0.3.delta" sparkle:deltaFrom="1.33.0.3" type="application/octet-stream" sparkle:edSignature="F8GSupM7EkPpuNHO9o+Ga41kAlAooG++oVV4//85LxV3NnnsXmJmF4Kg8C1xkXGKXinVVPyTVm7XcGQVzG+HAQ==" length="1014438"/>
+    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.34.0.1-von-1.33.0.2.delta" sparkle:deltaFrom="1.33.0.2" type="application/octet-stream" sparkle:edSignature="MWtJ7eE/S0q6eqYC6u9B9GQ6Y9sJpYAya1HNuI5znIW56eydK8tbwIbg7KoSLeVf7Xc9jBNz01Rua/0tZ7HlAQ==" length="1013386"/>
+    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.34.0.1-von-1.33.0.1.delta" sparkle:deltaFrom="1.33.0.1" type="application/octet-stream" sparkle:edSignature="VBEfdA2uFfG+q6sgzT6Kojh2wG8h8fRpMkub/nRT+bXKFtiG4m2/nyAFlg+6zq+D4JlqmbtJHa0qF4Zf6T4ODA==" length="1038834"/>
+    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.34.0.1-von-1.32.0.16.delta" sparkle:deltaFrom="1.32.0.16" type="application/octet-stream" sparkle:edSignature="F7/xX+PXbH5FcHpxFzkjsQ2DLvih5H/CcFlcnBB2MG01tZn7y5eZePMqPIaEd5kMq2MWMbecnCq8zs01eJhLDg==" length="1052042"/>
+    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.34.0.1-von-1.32.0.15.delta" sparkle:deltaFrom="1.32.0.15" type="application/octet-stream" sparkle:edSignature="eoFlF6mbYJdVcToNCUda4SiasyEzkGMDJ556l6CLeww5mgf76gMvw8mJA7217mJPOgQImrmS2TUesT75gpH5Bw==" length="1403294"/>
+  </sparkle:deltas>
+</item>
+<item>
   <title>Jarvis 1.33.0</title>
   <pubDate>Fri, 25 Dec 2026 17:17:44 GMT</pubDate>
   <sparkle:version>1.33.0.3</sparkle:version>
@@ -239,23 +256,6 @@
     <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.32.0.6-von-1.32.0.3.delta" sparkle:deltaFrom="1.32.0.3" type="application/octet-stream" sparkle:edSignature="xtbLYsXNvDQclA+XathC/ttnQeIBab30GH1uYba7gOcbVx0z9hwPLAax/zKiwH7qGCbuDApRzgENThGa+8TaDw==" length="1292114"/>
     <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.32.0.6-von-1.32.0.2.delta" sparkle:deltaFrom="1.32.0.2" type="application/octet-stream" sparkle:edSignature="LGApy2qdjmZsXTvfOPcFBN+h95L8BQ4XpqA4tlS7/8Klejbau4JbC7aO/JFR14855cA8oCSvNJiA2VFr3N0bAw==" length="1319746"/>
     <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.32.0.6-von-1.32.0.1.delta" sparkle:deltaFrom="1.32.0.1" type="application/octet-stream" sparkle:edSignature="LHoz+6xLHRzRsjBp4Fb5B++Q2KASM4FIVKb8Mwp7UQ4vSp3Qlbgy1AD4wy2SU/kX7QU8T97tg+2pMagwA0TTAA==" length="1339682"/>
-  </sparkle:deltas>
-</item>
-<item>
-  <title>Jarvis 1.32.0 (Testfassung)</title>
-  <pubDate>Tue, 22 Dec 2026 20:45:50 GMT</pubDate>
-  <sparkle:version>1.32.0.5</sparkle:version>
-  <sparkle:shortVersionString>1.32.0</sparkle:shortVersionString>
-  <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-  <sparkle:channel>test</sparkle:channel>
-  <description><![CDATA[<h3>Bedienung verbessert</h3><ul><li>Einstellungen: „Zurück“ führt wieder auf dieselbe Seite, und über den Vorschaubildern der Zusammenfassung lässt sich normal scrollen.</li><li>„Personen“ öffnet beim Zurückkehren ohne Hänger, und die Vertragsliste wird nicht mehr doppelt aufgebaut.</li><li>„Neuer Vertrag“: „Zurück“ geht zuverlässig einen Schritt zurück. Bisher konnte eine Frage doppelt stehen und der Dialog hängen bleiben.</li><li>Stellst du die Schrift groß und danach wieder auf „Normal“, bekommt das Fenster seine alte Breite zurück.</li><li>Die Angaben von Agenturen und im Schaufenster speichern nur noch mit Enter oder „Speichern“, nicht schon beim Wechsel ins nächste Feld.</li><li>Bewerber-Akte: Der Teil „Schaufenster“ ist nach dem Zurückkommen gleich auf dem neuesten Stand.</li><li>Gastfamilie: Die Team-Notiz verliert beim schnellen Weitertippen und Wegklicken keinen Text mehr.</li><li>Ändert sich beim Tippen im Hintergrund etwas, bleibt die Schreibmarke im Feld (Agenturen, Schaufenster, Zugänge).</li><li>Neue Partner-Agentur: Das Kürzel für die Nummern der Bewerber lässt sich jetzt auch in Jarvis eintragen.</li><li>Lange Mails öffnen an ihrem Anfang statt bei Signatur und Anhängen.</li></ul>]]></description>
-  <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.32.0.5.zip" type="application/octet-stream" sparkle:edSignature="V4tjC4yEOWyooODpU9dvRwFksV7cG3S3NAwIt46GlHIe+Sz9BO6+vVLmrMn4wI4Y+aGpMSHwSONNC8DDILHDBg==" length="12689195"/>
-  <sparkle:deltas>
-    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.32.0.5-von-1.32.0.4.delta" sparkle:deltaFrom="1.32.0.4" type="application/octet-stream" sparkle:edSignature="Jht/Q6kI8uXqcLVoOBG9fSVs+xlJ8KAwYZ8p17Th4QQ8zenzacUx6DFPHYONZ+57JIPDhRhyk6ACaVwH4DL9Bg==" length="1009542"/>
-    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.32.0.5-von-1.32.0.3.delta" sparkle:deltaFrom="1.32.0.3" type="application/octet-stream" sparkle:edSignature="YWnZQbfOPRupnP3jZ4sI1Ep2btC6szNQ8qgN+afv/rwOno6vvpDZ1VPNp3LMFd6RE6vMOb2yfD0J43/C+XPHAQ==" length="1119822"/>
-    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.32.0.5-von-1.32.0.2.delta" sparkle:deltaFrom="1.32.0.2" type="application/octet-stream" sparkle:edSignature="EbYCOEEq/ud++XFL/03/L3iTAEnLfnJr8EVkBvCpE2p666N087xuDeuSxDzTqWkOO6k4Q0RdlcCPQXNyIG0EBw==" length="1153222"/>
-    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.32.0.5-von-1.32.0.1.delta" sparkle:deltaFrom="1.32.0.1" type="application/octet-stream" sparkle:edSignature="2l2vNOKnvWF+RbflXM4FI7zGiUAJ+frKRBmfMO/EnxixQIix+Okm501mZHfcpQPyRBgq/H/Vv8j5SD9+hjHuBA==" length="1177222"/>
-    <enclosure url="https://raw.githubusercontent.com/Agentur-Akkus/jarvis-updates/main/versionen/Jarvis-1.32.0.5-von-1.31.0.2.delta" sparkle:deltaFrom="1.31.0.2" type="application/octet-stream" sparkle:edSignature="u0TqvXBiOyRcBL0M4w/IOBs87zflTh5D9zzeXqEvEmFaTtKzAQm+25WojI25DaW+jOjJAJMn7vGVEeWjXdIQAQ==" length="1702054"/>
   </sparkle:deltas>
 </item>
 </channel>
